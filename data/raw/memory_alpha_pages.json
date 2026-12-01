@@ -74,6 +74,24 @@
   "intro": "313-C was the designation of a Constitution-type escape pod in 2258."
  },
  {
+  "title": "342",
+  "categories": [
+   "Federation shuttles"
+  ],
+  "sidebar": "starship",
+  "infobox": {
+   "image": "Work Bee with cargo crates.jpg",
+   "name": "",
+   "class": "[[Workbee]]",
+   "registry": "342",
+   "owner": "{{Federation}}",
+   "operator": "[[Starfleet]]",
+   "status": "Active",
+   "datestatus": "2270s"
+  },
+  "intro": "342 was a Federation workbee that was in service with Starfleet in the mid-23rd century, attached to the San Francisco Fleet Yards. ()"
+ },
+ {
   "title": "5",
   "categories": [
    "Shuttles"
@@ -1278,25 +1296,6 @@
   "intro": "The Apollo spacecraft was a type of 20th century Earth spacecraft used by the United States of America during the 1960s and 1970s. The Apollo spacecraft, which consisted of three primary components, was propelled into space by means of a rocket. In the Apollo program, it was responsible for successfully placing a man in orbit of Earth and the moon, as well as conducting several successful moon landings. After the last mission on Luna, the spacecraft was responsible for transporting astronauts to the space station Skylab."
  },
  {
-  "title": "Apollo spacecraft",
-  "categories": [
-   "Earth spacecraft classes"
-  ],
-  "sidebar": "starship class",
-  "infobox": {
-   "name": "Apollo spacecraft",
-   "image": "Apollo CSM & LM.jpg",
-   "caption": "Apollo Command/Service Module and Lunar Module",
-   "image2": "Lunar Module above Luna.jpg",
-   "caption2": "Lunar Module in action",
-   "owner": "[[United States of America]]",
-   "operator": "[[NASA]]",
-   "type": "[[Space capsule]]/Lunar Module",
-   "active": "[[1967]]-[[1975]]"
-  },
-  "intro": "The Apollo spacecraft was a type of 20th century Earth spacecraft used by the United States of America during the 1960s and 1970s. The Apollo spacecraft, which consisted of three primary components, was propelled into space by means of a rocket. In the Apollo program, it was responsible for successfully placing a man in orbit of Earth and the moon, as well as conducting several successful moon landings. After the last mission on Luna, the spacecraft was responsible for transporting astronauts to the space station Skylab."
- },
- {
   "title": "Aqua-shuttle",
   "categories": [
    "Federation shuttle classes"
@@ -1889,6 +1888,8 @@
   "sidebar": "starship",
   "infobox": {
    "name": "''Astral Queen''",
+   "image": "Passenger manifest SS Manoa 03.jpg",
+   "caption": "As listed on a passenger manifest",
    "class": "[[Transport]]",
    "affiliation": "{{Federation}}",
    "status": "Active",
@@ -2187,6 +2188,8 @@
   "sidebar": "station",
   "infobox": {
    "name": "Axanar Starbase Terminal",
+   "image": "Passenger manifest SS Wisconsin 05.jpg",
+   "caption": "As listed on a passenger manifest",
    "type": "[[Starbase]]",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
@@ -3050,6 +3053,8 @@
   "sidebar": "station",
   "infobox": {
    "name": "Beta III Orbital Station",
+   "image": "Passenger manifest SS Wisconsin 05.jpg",
+   "caption": "As listed on a passenger manifest",
    "type": "[[Space station]]",
    "location": "In [[orbit]] of [[Beta III]]<br>[[C-111 system|C-111]] [[star system|system]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
@@ -4699,8 +4704,8 @@
   ],
   "sidebar": "starship",
   "infobox": {
-   "image": "Cervantes.jpg",
-   "caption": "The ''Cervantes'' in 2259",
+   "image": "Cervantes 15.png",
+   "caption": "The Cervantes in the Mat'Aar system",
    "name": "''Cervantes''",
    "dt": "''Cervantes''",
    "class": "[[Stamets type shuttlecraft|''Stamets''-type shuttlecraft]]",
@@ -4708,7 +4713,9 @@
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
    "status": "Destroyed",
-   "datestatus": "2263"
+   "datestatus": "2263",
+   "image2": "Cervantes.jpg",
+   "caption2": "The ''Cervantes'' in 2259"
   },
   "intro": "The Cervantes (NCC-1701/5) was a Stamets-type Federation shuttlecraft in service to Starfleet during the 23rd century. It was attached to the ."
  },
@@ -7014,7 +7021,7 @@
   "sidebar": "starship class",
   "infobox": {
    "name": "D7 class",
-   "dt": "''D7'' class",
+   "dt": "",
    "tab1": "2250s-2260s",
    "tab2": "2270s",
    "t1image": "D'Chok's battle cruiser.png",
@@ -8693,6 +8700,7 @@
   "sidebar": "station",
   "infobox": {
    "name": "Denkir Orbital City",
+   "image": "Passenger manifest SS Kogin 11.jpg",
    "type": "[[Space station]]",
    "location": "[[Denkir system]]<br>[[Alpha Quadrant]]",
    "status": "Active",
@@ -9759,6 +9767,8 @@
   "sidebar": "station",
   "infobox": {
    "name": "Elba II Orbital Transit Station",
+   "image": "Passenger manifest SS Kogin 05.jpg",
+   "caption": "As listed on a passenger manifest",
    "type": "[[Space station]]",
    "location": "In [[orbit]] of [[Elba II]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
@@ -9950,6 +9960,8 @@
   "sidebar": "station",
   "infobox": {
    "name": "Eminiar VII Starbase",
+   "image": "Passenger manifest SS Kogin 05.jpg",
+   "caption": "As listed on a passenger manifest",
    "type": "[[Starbase]]",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
@@ -11967,7 +11979,8 @@
    "owner": "[[United States of America]]",
    "operator": "[[NASA]]",
    "status": "Active",
-   "datestatus": "1962"
+   "datestatus": "1962",
+   "logo": "Friendship 7 patch.jpg"
   },
   "intro": "Friendship 7 was an American space capsule operated by NASA for its Project Mercury. It was the agency's first manned orbital mission. The pilot on this flight was astronaut John Glenn. ()"
  },
@@ -12737,27 +12750,6 @@
   "sidebar": null,
   "infobox": {},
   "intro": "A geoterraforming vessel was a type of starship."
- },
- {
-  "title": "Geronimo",
-  "categories": [
-   "Federation shuttles"
-  ],
-  "sidebar": "starship",
-  "infobox": {
-   "image": "Shuttlecraft 12648.jpg",
-   "caption": "Forward port view",
-   "name": "''Geronimo''",
-   "class": "{{type|Geronimo}}",
-   "registry": "[[NCC]]-7901",
-   "owner": "{{Federation}}",
-   "operator": "[[Starfleet]]",
-   "status": "Active",
-   "datestatus": "2250s",
-   "image2": "Shuttlecraft 12648 cockpit.jpg",
-   "caption2": ""
-  },
-  "intro": "The Geronimo (NCC-7901), also identified as \"shuttlecraft 12648\", was a 23rd century Federation shuttlecraft that was in service in the 2250s. This type of shuttlecraft had a large aft section with dorsal mounted nacelles. This type of shuttle was protected by blast shields."
  },
  {
   "title": "Geronimo",
@@ -13915,7 +13907,7 @@
   ],
   "sidebar": null,
   "infobox": {},
-  "intro": "A holographic lab, or hololab, was a facility were holograms would go for maintenance."
+  "intro": "A holographic lab, or hololab, was a facility where holograms would go for maintenance."
  },
  {
   "title": "Holographic research lab",
@@ -14045,6 +14037,8 @@
   "sidebar": "station",
   "infobox": {
    "name": "Hubble Deep Space Station",
+   "image": "Passenger manifest SS Kogin 09.jpg",
+   "caption": "As listed on a passenger manifest",
    "type": "[[Deep space]] [[space station|station]]",
    "location": "[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
@@ -14060,6 +14054,8 @@
   "sidebar": "station",
   "infobox": {
    "name": "Hubble Space Telescope",
+   "image": "Passenger manifest SS Kogin 12.jpg",
+   "caption": "As listed on a passenger manifest",
    "type": "Manned [[space]] [[telescope]]",
    "location": "[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
@@ -15139,18 +15135,18 @@
   "intro": "The ISS Shenzhou (NCC-1227) was a starship that was in service to the Terran Empire in the mid-23rd century."
  },
  {
-  "title": "ISS Voyager (NCC-74656-A)",
+  "title": "ISS Voyager (ISS-74656-A)",
   "categories": [
    "Starships (mirror)"
   ],
   "sidebar": "starship",
   "infobox": {
    "name": "ISS ''Voyager''",
-   "dt": "ISS ''Voyager'' (NCC-74656-A)",
+   "dt": "ISS ''Voyager'' (ISS-74656-A)",
    "image": "ISS Voyager (ISS-74656-A).png",
    "caption": "ISS Voyager firing phasers",
    "class": "{{class|Lamarr}}",
-   "registry": "[[NCC]]-74656-A",
+   "registry": "[[ISS]]-74656-A{{footnote|B|R}}<br>[[NCC]]-74656-A{{footnote|B|R}}",
    "owner": "[[Terran Empire]]",
    "operator": "{{mu|Starfleet}}",
    "status": "Active",
@@ -18703,7 +18699,7 @@
    "location": "[[Sector 30|Sector 30/489]]<br>[[Beta Quadrant]]",
    "affiliation": "{{Federation}}",
    "status": "Habitable",
-   "datestatus": "2366"
+   "datestatus": "2384"
   },
   "intro": "Lya III was the inhabited third planet in its star system. This system, in Sector 30/489, was located near the Giles Belt and the Nel Bato system. This planet was home to a Federation starbase administered by Starfleet. Subspace messages sent from this starbase to ships positioned near the outpost Sierra VI, which was located on the Federation side of the Federation-Romulan border, had a delay time of two hours and twenty-two minutes."
  },
@@ -19291,11 +19287,11 @@
    "scaption": "The Klingon outpost on Maranga IV (2370)",
    "type": "[[Planet]]",
    "affiliation": "[[Klingon Empire]]",
-   "location": "[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
+   "location": "[[Beta Quadrant]]",
    "status": "Habitable",
    "datestatus": "2370"
   },
-  "intro": "Maranga IV was the inhabited fourth planet in its star system. This was the location of a Klingon outpost. Maranga IV was near the border of the Federation, from which it was located on the far side of the Vodrey Nebula."
+  "intro": "Maranga IV was the inhabited fourth planet in its star system. Located near the Vodrey Nebula in the Beta Quadrant, this Class M world was home to a Klingon outpost in the 24th century."
  },
  {
   "title": "Marauder class",
@@ -20029,6 +20025,7 @@
   "sidebar": "station",
   "infobox": {
    "name": "Midos V Satellite City Spaceport",
+   "image": "Passenger manifest SS Wisconsin 01.jpg",
    "type": "[[Spaceport]]",
    "location": "In [[orbit]] of [[Midos V]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
@@ -20988,6 +20985,15 @@
   "intro": "The NSS T'Pau was a starship operated by the Ni'Var Government during the late 32nd century."
  },
  {
+  "title": "NVC",
+  "categories": [
+   "Prefixes"
+  ],
+  "sidebar": null,
+  "infobox": {},
+  "intro": "NVC was a three-letter prefix for Federation starship registry numbers in an alternate timeline 25th century, similar to the NCC prefix commonly found on Federation ships in previous centuries."
+ },
+ {
   "title": "NX",
   "categories": [
    "Prefixes"
@@ -21417,6 +21423,7 @@
   "sidebar": "station",
   "infobox": {
    "name": "New Paris Colony Starbase",
+   "image": "Passenger manifest SS Wisconsin 01.jpg",
    "type": "[[Starbase]]",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
@@ -24188,11 +24195,11 @@
   "sidebar": "station",
   "infobox": {
    "name": "Pollux IV Orbital Station",
+   "image": "Passenger manifest SS Kogin 09.jpg",
    "type": "[[Space station]]",
    "location": "In [[orbit]] of [[Pollux IV]]<br>[[Beta Geminorum system|Beta Geminorum]] [[star system|system]]<br>[[Alpha Quadrant]]",
    "status": "Active",
-   "datestatus": "2328",
-   "image": "Inheritance passenger manifest 2.jpg"
+   "datestatus": "2328"
   },
   "intro": "Pollux IV Orbital Station, also called Pollux IV Orbital City, was an space station orbiting the planet Pollux IV."
  },
@@ -24573,15 +24580,15 @@
    "name": "Pyris VII",
    "orbital": "Pyris VII, remastered.jpg",
    "ocaption": "Pyris VII",
-   "surface": "Pyris VII castle, remastered.jpg",
-   "scaption": "The castle on Pyris VII",
    "type": "[[Planet]]",
+   "status": "Habitable",
+   "datestatus": "2328",
    "species": "None",
    "location": "[[Unnamed Alpha and Beta Quadrant star systems#Pyris VII system|Unnamed system]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
-   "status": "Habitable",
-   "datestatus": "2328"
+   "surface": "Pyris VII castle, remastered.jpg",
+   "scaption": "The castle on Pyris VII"
   },
-  "intro": "Pyris VII was the inhabited seventh planet of an unnamed system. The planet was located somewhere in the Alpha or Beta Quadrant. Prior to stardate 3018, several mapping expeditions had revealed no indigenous lifeforms on the planet."
+  "intro": "Pyris VII was the inhabited seventh planet of an unnamed system. The planet was located somewhere in the Alpha or Beta Quadrant."
  },
  {
   "title": "Q'Maire",
@@ -24701,11 +24708,12 @@
   "sidebar": "station",
   "infobox": {
    "name": "Quadrant 904 Central Station",
+   "image": "Passenger manifest SS Kogin 02.jpg",
+   "caption": "As listed on a passenger manifest",
    "type": "[[Space station]]",
    "location": "[[Quadrant 904]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
-   "datestatus": "2328",
-   "image": "Inheritance passenger manifest 2.jpg"
+   "datestatus": "2328"
   },
   "intro": "Quadrant 904 Central Station was a space station in Quadrant 904."
  },
@@ -24925,13 +24933,13 @@
    "caption": "Left-most ship",
    "name": "''Raging Queen''",
    "class": "{{Class|Curry}}",
-   "registry": "[[NCC]]-42284",
+   "registry": "[[NCC]]-42264",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
    "status": "Active",
    "datestatus": "2374"
   },
-  "intro": "The Raging Queen (NCC-42284) was a 24th century Federation starship operated by Starfleet. It fought in the Dominion War."
+  "intro": "The Raging Queen (NCC-42264) was a 24th century Federation starship operated by Starfleet. It fought in the Dominion War."
  },
  {
   "title": "Raider",
@@ -25888,11 +25896,11 @@
   "sidebar": "station",
   "infobox": {
    "name": "Rigel VII Lagrange colony",
+   "image": "Passenger manifest SS Manoa 02.jpg",
    "type": "[[Space station]]",
    "location": "Located at a [[Lagrange point]] near [[Rigel VII]]<br>[[Rigel system]]<br>[[Alpha Quadrant]]",
    "status": "Active",
-   "datestatus": "2328",
-   "image": "Inheritance passenger manifest 1.jpg"
+   "datestatus": "2328"
   },
   "intro": "Rigel VII Lagrange colony was a space station colony located at a Lagrange point near Rigel VII."
  },
@@ -26826,10 +26834,10 @@
   ],
   "sidebar": "starship",
   "infobox": {
-   "image": "Inheritance_passenger_manifest_2.jpg",
-   "caption": "Passenger manifests of the Kogin",
    "name": "SS ''Kogin''",
    "dt": "SS ''Kogin''",
+   "image": "Passenger manifest SS Kogin 02.jpg",
+   "caption": "Passenger manifests of the Kogin",
    "class": "[[Transport]]",
    "registry": "[[NAR]]-24016",
    "affiliation": "{{Federation}}",
@@ -27347,6 +27355,28 @@
    "datestatus": "2373"
   },
   "intro": "The Sacajawea was an illusion of the Type 6 shuttlecraft of the same name. It was created in 2373 by a member of an unidentified alien species as part of a plan to entice Captain Kathryn Janeway into joining it. ()"
+ },
+ {
+  "title": "Sadagar",
+  "categories": [
+   "Federation shuttles"
+  ],
+  "sidebar": "starship",
+  "infobox": {
+   "image": "Sadagar entering atmosphere.jpg",
+   "caption": "Sadagar entering atmosphere in 2261",
+   "name": "''Sadagar''",
+   "dt": "",
+   "class": "[[Stamets type shuttlecraft|''Stamets''-type]]",
+   "registry": "[[NCC]]-1701/5",
+   "owner": "{{Federation}}",
+   "operator": "[[Starfleet]]",
+   "status": "Abandoned",
+   "datestatus": "2261",
+   "image2": "Sadagar name.jpg",
+   "caption2": "A screen displaying the Sadagar's name"
+  },
+  "intro": "The Sadagar (NCC-1701/5) was a Stamets-type Federation shuttlecraft in service to Starfleet during the 23rd century. It was attached to the , with the number 5."
  },
  {
   "title": "Sagan class",
@@ -29861,7 +29891,7 @@
    "operator": "[[Starfleet]]",
    "status": "Active",
    "location": "[[Beta Quadrant]]",
-   "datestatus": "2368",
+   "datestatus": "3196",
    "type": "[[Starbase]]",
    "image": "Spock's last known location - helm.jpg"
   },
@@ -30381,7 +30411,7 @@
    "operator": "[[Starfleet]]",
    "status": "Active",
    "location": "[[Alpha Quadrant]]",
-   "datestatus": "3195"
+   "datestatus": "3196"
   },
   "intro": "Starbase 211, abbreviated as SB211, was a Federation starbase administered by Starfleet. This base was in the Alpha Quadrant."
  },
@@ -30553,7 +30583,8 @@
    "location": "On a [[Starbase 234 planet|planet]]<br>[[Unnamed Alpha and Beta Quadrant star systems#Starbase 234 system|Unnamed system]]<br> [[Beta Quadrant]]",
    "datestatus": "3196",
    "image2": "USS Sutherland at Starbase 234.jpg",
-   "caption2": "USS Sutherland in drydock at Starbase 234 in 2367"
+   "caption2": "USS Sutherland in drydock at Starbase 234 in 2367",
+   "type": "[[Starbase]]"
   },
   "intro": "Starbase 234, abbreviated as SB234, was a Federation starbase administered by Starfleet. This planetary base was located in an unnamed system in the Beta Quadrant."
  },
@@ -30680,6 +30711,24 @@
    "datestatus": "3196"
   },
   "intro": "Starbase 257, abbreviated as SB257, was a Federation starbase that was in service with Starfleet. The outpost was located in the Alpha Quadrant."
+ },
+ {
+  "title": "Starbase 26",
+  "categories": [
+   "Starbases"
+  ],
+  "sidebar": "station",
+  "infobox": {
+   "name": "Starbase 26",
+   "map": "Section 31 map",
+   "type": "[[Starbase]]",
+   "owner": "{{Federation}}",
+   "operator": "[[Starfleet]]",
+   "location": "[[Beta Quadrant]]",
+   "status": "Active",
+   "datestatus": "24th century"
+  },
+  "intro": "Starbase 26, abbreviated as SB26, was a Federation starbase that was administered by Starfleet. This base was located in the Beta Quadrant."
  },
  {
   "title": "Starbase 260",
@@ -30930,7 +30979,8 @@
    "status": "Active",
    "location": "[[Beta Quadrant]]",
    "datestatus": "3196",
-   "image": "Mempa system possible courses.jpg"
+   "image": "Mempa system possible courses.jpg",
+   "type": "[[Starbase]]"
   },
   "intro": "Starbase 343, abbreviated as SB343, was a Federation starbase administered by Starfleet. This base was located in the Beta Quadrant."
  },
@@ -31107,12 +31157,13 @@
    "name": "Starbase 41",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
-   "location": "[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
+   "location": "[[Alpha Quadrant]]",
    "status": "Active",
    "datestatus": "3196",
-   "image": "Omega-47 barrier.png"
+   "image": "Omega-47 barrier.png",
+   "type": "[[Starbase]]"
   },
-  "intro": "Starbase 41 was a Federation starbase in operation during the late-24th century."
+  "intro": "Starbase 41 was a Federation starbase administered by Starfleet in the Alpha Quadrant."
  },
  {
   "title": "Starbase 410",
@@ -31258,13 +31309,12 @@
   "infobox": {
    "name": "Starbase 46",
    "image": "Romulan Neutral Zone star chart, 2259.png",
-   "type": "",
-   "owner": "[[United Federation of Planets]]",
+   "type": "[[Starbase]]",
+   "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
    "status": "Active",
    "location": "[[Alpha Quadrant]]",
-   "datestatus": "2401",
-   "image2": ""
+   "datestatus": "3196"
   },
   "intro": "Starbase 46 was a Federation starbase near Organia, administered by Starfleet."
  },
@@ -31854,9 +31904,27 @@
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
    "status": "Wrecked",
-   "datestatus": "3195"
+   "datestatus": "3196",
+   "location": "[[Beta Quadrant]]"
   },
-  "intro": "Starbase J19-Alpha was a Federation starbase operated by Starfleet in the late 32nd century. The space station was an experimental platform for developing new weapons. The was assigned to its defense."
+  "intro": "Starbase J19-Alpha was a Federation starbase operated by Starfleet in the Beta Quadrant."
+ },
+ {
+  "title": "Starbase K-27",
+  "categories": [
+   "Starbases"
+  ],
+  "sidebar": "station",
+  "infobox": {
+   "name": "Starbase K-27",
+   "type": "[[Starbase]]",
+   "owner": "{{Federation}}",
+   "operator": "[[Starfleet]]",
+   "status": "Active",
+   "location": "[[Beta Quadrant]]",
+   "datestatus": "3196"
+  },
+  "intro": "Starbase K-27 was a Federation starbase administered by Starfleet in the Beta Quadrant."
  },
  {
   "title": "Starbase Meta",
@@ -31917,12 +31985,12 @@
   "infobox": {
    "name": "Starbase Trailer Twenty-Nine",
    "image": "Starbase Trailer Twenty-Nine.jpg",
+   "type": "[[Starbase]]",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
    "location": "[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
-   "datestatus": "2364",
-   "type": "[[Starbase]]"
+   "datestatus": "2364"
   },
   "intro": "Starbase Trailer Twenty-Nine was a Federation starbase administered by Starfleet. This starbase was located somewhere in the Alpha or Beta Quadrant."
  },
@@ -33392,6 +33460,7 @@
   "sidebar": "station",
   "infobox": {
    "name": "Tau Ceti Deep Space Station",
+   "image": "Passenger manifest SS Kogin 14.jpg",
    "type": "[[Deep space]] [[space station|station]]",
    "location": "[[Tau Ceti]] [[star system|system]]<br>[[Alpha Quadrant]]<br/>~12 [[light year]]s from [[Sol]]",
    "status": "Active",
@@ -34870,13 +34939,14 @@
   "sidebar": "star system",
   "infobox": {
    "name": "Triona system",
-   "location": "A [[Unnamed Alpha and Beta Quadrant sectors#Triona system sector|remote sector]],<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
+   "location": "A [[Unnamed Alpha and Beta Quadrant sectors#Triona system sector|remote sector]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "type": "[[Star system]]",
-   "status": "Intact",
-   "datestatus": "2369",
-   "affiliation": "{{Federation}}"
+   "status": "Inhabited",
+   "datestatus": "3196",
+   "affiliation": "{{Federation}}",
+   "planets": "[[Triona]]"
   },
-  "intro": "The Triona system was an inhabited star system located in a remote sector."
+  "intro": "The Triona system was an inhabited planetary system located in a remote sector of the Alpha or Beta Quadrant."
  },
  {
   "title": "Triskelion Orbital Station",
@@ -34886,6 +34956,7 @@
   "sidebar": "station",
   "infobox": {
    "name": "Triskelion Orbital Station",
+   "image": "Passenger manifest SS Kogin 14.jpg",
    "type": "[[Space station]]",
    "location": "In [[orbit]] of [[Triskelion]]<br>[[M24 Alpha system|M24 Alpha]] [[star system]]<br>[[Alpha Quadrant|Alpha]] or [[Beta Quadrant]]",
    "status": "Active",
@@ -35984,15 +36055,15 @@
   "infobox": {
    "name": "USS ''Appalachia''",
    "dt": "USS ''Appalachia''",
-   "image": "NCC-52136.jpg",
+   "image": "Frontier Day fleet formation, 3.jpg",
    "class": "{{class|Steamrunner}}",
    "registry": "[[NCC]]-52136",
    "owner": "[[United Federation of Planets]]",
    "operator": "[[Starfleet]]",
    "status": "Active",
    "datestatus": "2401",
-   "image2": "Frontier Day fleet formation, 3.jpg",
-   "caption2": "Listed on a fleet formation display"
+   "image2": "NCC-52136.jpg",
+   "caption": "Listed on a fleet formation display"
   },
   "intro": "The USS Appalachia (NCC-52136) was a 24th century Federation starship operated by Starfleet."
  },
@@ -37976,9 +38047,9 @@
   ],
   "sidebar": "starship",
   "infobox": {
-   "image": "USS Defiant in 2375.jpg",
+   "image": "USS Defiant NX-74205 2374.jpg",
    "name": "USS ''Defiant''",
-   "dt": "USS ''Defiant'' (2370)",
+   "dt": "USS ''Defiant'' (2374)",
    "class": "{{class|Defiant}}",
    "registry": "[[NX]]-74205",
    "owner": "[[United Federation of Planets]]",
@@ -43701,13 +43772,13 @@
    "name": "USS ''Rhode Island''",
    "dt": "USS ''Rhode Island''",
    "class": "{{class|Nova}} ([[refit]])",
-   "registry": "[[NCC]]-72701",
+   "registry": "[[NCC]]-72701/[[NVC]]-1029",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
    "status": "Uncertain",
    "datestatus": "2402"
   },
-  "intro": "The USS Rhode Island (NCC-72701) was a 25th century refit Federation starship operated by Starfleet in an alternate timeline."
+  "intro": "The USS Rhode Island (NCC-72701/NVC-1029) was a 25th century refit Federation starship operated by Starfleet in an alternate timeline."
  },
  {
   "title": "USS Ride",
@@ -44137,7 +44208,7 @@
    "registry": "[[NCC]]-1887 {{small|''(2286)''}}<br>NCC-31911 {{small|''(2401)'', for museum purposes}}",
    "owner": "{{Federation}}",
    "operator": "[[Starfleet]]",
-   "status": "[[Museum ship|Preserved]]",
+   "status": "Decommissioned. [[Museum ship|Restored and preserved]] as {{USS|Saratoga|NCC-31911}} (NCC-31911)",
    "datestatus": "2401",
    "image2": "USS Saratoga at Fleet Museum.jpg"
   },
@@ -47617,6 +47688,7 @@
   "sidebar": "station",
   "infobox": {
    "name": "Vega colony",
+   "image": "Passenger manifest SS Kogin 01.jpg",
    "type": "[[Colony]]",
    "affiliation": "[[United Earth]]<br>{{Federation}}",
    "location": "[[Vega]] [[star system|system]]<br>[[Alpha Quadrant]]<br>~25 [[light year]]s from [[Sol]]",
@@ -47701,13 +47773,15 @@
   "infobox": {
    "name": "Venus",
    "aka": "Sol II",
+   "image": "Sol system, The Cage.jpg",
+   "caption": "The orbit of Venus around Sol",
    "type": "[[Planet]]",
-   "satellites": "None",
-   "location": "[[Sol system]]<br>[[Sector 001]]<br>[[Alpha Quadrant]]",
+   "diameter": "12,104 [[kilometer]]s (7,522 [[mile]]s) {{small|([[equator]]ial [[diameter]])}}",
    "affiliation": "{{Federation}}",
    "status": "Intact",
    "datestatus": "3196",
-   "diameter": "12,104 [[kilometer]]s (7,522 [[mile]]s) {{small|([[equator]]ial [[diameter]])}}"
+   "satellites": "None",
+   "location": "[[Sol system]]<br>[[Sector 001]]<br>[[Alpha Quadrant]]"
   },
   "intro": "Venus (also known as Sol II) was the inhabited second planet of the Sol system. The planet was located in Sector 001, Alpha Quadrant."
  },

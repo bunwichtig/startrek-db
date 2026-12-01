@@ -1,5 +1,5 @@
 {
- "built": "2026-11-07",
+ "built": "2026-12-01",
  "quadrants": [
   {
    "id": "alpha",
@@ -315,7 +315,7 @@
    "license": "CC BY-NC 4.0",
    "url": "https://memory-alpha.fandom.com",
    "licenseUrl": "https://creativecommons.org/licenses/by-nc/4.0/deed.de",
-   "count": 3250,
+   "count": 3253,
    "unit": "Artikel ausgewertet",
    "text": "Das Fan-Wiki zum Star-Trek-Kanon. Direkt gelesen werden Kategorien, Infoboxen und der erste Absatz jedes Schiffsartikels. Die Lizenz erlaubt Weitergabe mit Namensnennung, aber keine kommerzielle Nutzung. Bilder aus Memory Alpha werden nicht übernommen."
   },
@@ -955,7 +955,7 @@
    ],
    "ships": [
     456,
-    1547
+    1548
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Aqua-shuttle",
    "intro": "The aqua-shuttle was a type of Federation shuttle stowed aboard the shuttlebay of vessels during the late 2260s."
@@ -1532,7 +1532,7 @@
     131,
     132,
     133,
-    1458
+    1459
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Borg_cube",
    "intro": "The Borg cube was a type of starship used by the Borg Collective in the 24th century. Along with the Borg sphere, cubes were among the primary types of vessel for its fleet. (; )",
@@ -2375,15 +2375,15 @@
     457,
     530,
     613,
-    1454,
-    1464,
-    1472,
-    1486,
+    1455,
+    1465,
+    1473,
     1487,
     1488,
-    1546,
-    1553,
-    1570
+    1489,
+    1547,
+    1554,
+    1573
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Class_F_shuttlecraft",
    "intro": "The Class F shuttlecraft was the standard issue Starfleet shuttlecraft during the mid-23rd century."
@@ -3075,7 +3075,7 @@
     "Klingon Empire"
    ],
    "ships": [
-    1495
+    1496
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/D5_class",
    "intro": "The D5-class battle cruiser was a type of large warship that was in service with the Klingon Imperial Fleet during the mid-22nd century."
@@ -5442,7 +5442,7 @@
     821,
     1426,
     1427,
-    1465
+    1466
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Jem%27Hadar_fighter",
    "intro": "A Jem'Hadar fighter, or Jem'Hadar attack ship, was a small type of warship that formed the bulk of the Dominion fleet. These versatile starships were also known to perform the roles of patrol ships and scout ships."
@@ -6031,22 +6031,22 @@
     "Klingon Empire"
    ],
    "ships": [
-    1497,
     1498,
     1499,
-    1504,
-    1507,
-    1510,
+    1500,
+    1505,
+    1508,
     1511,
     1512,
-    1514,
-    1516,
+    1513,
+    1515,
     1517,
-    1519,
-    1522,
+    1518,
+    1520,
     1523,
-    1529,
-    1530
+    1524,
+    1530,
+    1531
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Klingon_Bird-of-Prey_%2832nd_century%29",
    "intro": "The Klingon Bird-of-Prey was a class of warship utilized by the Klingons, from at least the mid 22nd century through the late 32nd century, having undergone numerous design changes in that timeframe."
@@ -7274,8 +7274,8 @@
     "United Federation of Planets"
    ],
    "ships": [
-    1476,
-    1477
+    1477,
+    1478
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Miranda_type_escape_pod",
    "intro": "The Miranda type escape pod was a type of emergency escape vehicle used on starships."
@@ -7448,9 +7448,9 @@
     452,
     453,
     454,
-    1542,
-    1544,
-    1545
+    1543,
+    1545,
+    1546
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/NCC-1701/3_type_shuttlecraft",
    "intro": "The NCC-1701/3 type shuttlecraft was a shuttlecraft type used by Starfleet in 2269."
@@ -9986,7 +9986,7 @@
    "n": "Sovereign type escape pod",
    "f": "none",
    "ships": [
-    1449
+    1450
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Sovereign_type_escape_pod",
    "intro": "The Sovereign-type escape pod was a type of escape pod used aboard , , , and starships. (; )"
@@ -10169,13 +10169,14 @@
     78,
     282,
     687,
-    1443,
-    1445,
-    1452,
-    1459,
-    1485,
-    1543,
-    1563
+    1444,
+    1446,
+    1453,
+    1460,
+    1486,
+    1544,
+    1565,
+    1568
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Stamets_type_shuttlecraft",
    "intro": "The Stamets-type shuttlecraft was a shuttlecraft design in use by Starfleet in the 2250s and 2260s."
@@ -11406,7 +11407,7 @@
     302,
     586,
     1128,
-    1491
+    1492
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Type_14_shuttlecraft",
    "intro": "The Type 14 shuttlecraft was a type of Federation shuttle operated by Starfleet in the early 25th century."
@@ -11462,7 +11463,7 @@
     "United Federation of Planets"
    ],
    "ships": [
-    1479
+    1480
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Type_18_shuttlepod",
    "intro": "The Type 18 shuttlepod was a type of Federation Starfleet warp-capable shuttlecraft."
@@ -11543,7 +11544,7 @@
     567,
     1438,
     1440,
-    1536
+    1537
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Type_6A_shuttlecraft",
    "intro": "The Type 6A shuttlecraft was a warp-capable Federation shuttlecraft that was in service to Starfleet during the late 24th century. At least five were assigned to the , while the and the were each assigned at least three."
@@ -12252,7 +12253,9 @@
    "own": [
     "United Federation of Planets"
    ],
-   "ships": [],
+   "ships": [
+    1443
+   ],
    "ma": "https://memory-alpha.fandom.com/wiki/Workbee_%28alternate_reality%29",
    "intro": "The workbee, also known as a cargo management unit or extricator, was a small utility spacecraft used by the Federation from the late 23rd and 24th centuries. It was an apparent successor to the worker bee from the 2250s."
   },
@@ -12707,7 +12710,7 @@
    ],
    "ships": [
     1434,
-    1700
+    1706
    ],
    "ma": "https://memory-alpha.fandom.com/wiki/Yridian_shuttle",
    "intro": "The Yridian shuttle was a shuttlecraft-sized vessel utilized by the Yridians during the 2360s. Such a vessel was capable of traveling at warp speeds, and performing planetary landings."
@@ -13898,7 +13901,7 @@
     "NASA"
    ],
    "ships": [
-    1483
+    1484
    ],
    "src": "ma",
    "ma": "https://memory-alpha.fandom.com/wiki/Mercury_capsule",
@@ -13998,7 +14001,7 @@
     "Orion Syndicate"
    ],
    "ships": [
-    1561
+    1563
    ],
    "src": "ma",
    "ma": "https://memory-alpha.fandom.com/wiki/Orion_destroyer",
@@ -14687,7 +14690,7 @@
     "Starfleet"
    ],
    "ships": [
-    1572
+    1575
    ],
    "src": "ma",
    "ma": "https://memory-alpha.fandom.com/wiki/Type_4_shuttlecraft",
@@ -21082,9 +21085,7 @@
    "st": "Active",
    "d": "2374",
    "c": 145,
-   "f": "federation",
-   "ma": "https://memory-alpha.fandom.com/wiki/Raging_Queen",
-   "intro": "The Raging Queen (NCC-42284) was a 24th century Federation starship operated by Starfleet. It fought in the Dominion War."
+   "f": "federation"
   },
   {
    "i": 558,
@@ -23369,7 +23370,7 @@
    "c": -1,
    "f": "federation",
    "ma": "https://memory-alpha.fandom.com/wiki/Starbase_41",
-   "intro": "Starbase 41 was a Federation starbase in operation during the late-24th century."
+   "intro": "Starbase 41 was a Federation starbase administered by Starfleet in the Alpha Quadrant."
   },
   {
    "i": 762,
@@ -29107,9 +29108,7 @@
    "st": "Active",
    "d": "2404",
    "c": 416,
-   "f": "federation",
-   "ma": "https://memory-alpha.fandom.com/wiki/USS_Rhode_Island",
-   "intro": "The USS Rhode Island (NCC-72701) was a 25th century refit Federation starship operated by Starfleet in an alternate timeline."
+   "f": "federation"
   },
   {
    "i": 1252,
@@ -31316,6 +31315,20 @@
   },
   {
    "i": 1443,
+   "n": "342",
+   "r": "342",
+   "st": "Active",
+   "d": "2270s",
+   "c": 685,
+   "f": "federation",
+   "own": "Federation",
+   "op": "Starfleet",
+   "src": "ma",
+   "ma": "https://memory-alpha.fandom.com/wiki/342",
+   "intro": "342 was a Federation workbee that was in service with Starfleet in the mid-23rd century, attached to the San Francisco Fleet Yards."
+  },
+  {
+   "i": 1444,
    "n": "Alvarez",
    "r": "NCC-1701/13",
    "st": "Unknown",
@@ -31329,7 +31342,7 @@
    "intro": "The Alvarez (NCC-1701/13) was a Stamets-type Federation shuttlecraft in service to Starfleet during the 23rd century. It was attached to the , with the number 13."
   },
   {
-   "i": 1444,
+   "i": 1445,
    "n": "Angelo-1",
    "c": -1,
    "f": "none",
@@ -31338,7 +31351,7 @@
    "intro": "The Angelo-1 was a 23rd century Federation surveillance probe."
   },
   {
-   "i": 1445,
+   "i": 1446,
    "n": "Archimedes",
    "r": "NCC-1701/08",
    "st": "Crashed",
@@ -31352,7 +31365,7 @@
    "intro": "The Archimedes (NCC-1701/08) was a Stamets-type Federation shuttlecraft in service to Starfleet during the 23rd century. It was attached to the ."
   },
   {
-   "i": 1446,
+   "i": 1447,
    "n": "Ariel",
    "st": "Abandoned",
    "d": "2269",
@@ -31366,7 +31379,7 @@
    "intro": "The Ariel was a 23rd century Federation starship operated by Starfleet."
   },
   {
-   "i": 1447,
+   "i": 1448,
    "n": "Arkaria Base",
    "st": "Active",
    "d": "2365",
@@ -31381,7 +31394,7 @@
    "intro": "Arkaria Base was an outpost located on the planet Arkaria that controlled the orbiting Remmler Array, used for baryon sweeps. The base was run by Starfleet Commander Calvin Hutchinson until 2369, when he was murdered."
   },
   {
-   "i": 1448,
+   "i": 1449,
    "n": "Athena shuttle 5",
    "r": "5",
    "st": "Active",
@@ -31396,7 +31409,7 @@
    "intro": "Shuttle 5 was a shuttlecraft carried by the ."
   },
   {
-   "i": 1449,
+   "i": 1450,
    "n": "B-25",
    "r": "B-25",
    "st": "Recovered",
@@ -31410,7 +31423,7 @@
    "intro": "The B-25 was the designation of a Sovereign-type escape pod assigned to the ."
   },
   {
-   "i": 1450,
+   "i": 1451,
    "n": "Baraam",
    "st": "Active",
    "d": "24th century",
@@ -31425,7 +31438,7 @@
    "intro": "The Baraam was a space station in operation during the 24th century, serving as a luxury entertainment venue with a nightclub and guest accommodations. The station was constantly surrounded by a large number of small spacecraft and was equipped with warp drive."
   },
   {
-   "i": 1451,
+   "i": 1452,
    "n": "Bavali Station",
    "st": "Active",
    "d": "3196",
@@ -31441,7 +31454,7 @@
    "intro": "Bavali Station was a Federation fuel refinery constructed by Starfleet in 2259. Located at the frontier of known space inside the deuterium-rich Bannon's Nebula, the outpost was expected to unlock \"half the quadrant\" for a new age of exploration. It was also positioned to counter recent expansionism by the Gorn, due to its proximity to their territory."
   },
   {
-   "i": 1452,
+   "i": 1453,
    "n": "Cervantes",
    "r": "NCC-1701/5",
    "st": "Destroyed",
@@ -31455,7 +31468,7 @@
    "intro": "The Cervantes (NCC-1701/5) was a Stamets-type Federation shuttlecraft in service to Starfleet during the 23rd century. It was attached to the ."
   },
   {
-   "i": 1453,
+   "i": 1454,
    "n": "Colony Cestus III",
    "st": "Destroyed",
    "d": "2267",
@@ -31470,7 +31483,7 @@
    "intro": "Colony Cestus III was a Federation colony on the planet Cestus III. This colony was located in the Beta Quadrant. It was an isolated and remote colony on the edge of Federation space and was established to be an observation outpost. The last commander of this colony was Commodore Travers."
   },
   {
-   "i": 1454,
+   "i": 1455,
    "n": "Columbus",
    "r": "NCC-1701⁄2",
    "st": "Active",
@@ -31484,7 +31497,7 @@
    "intro": "The Columbus (NCC-1701⁄2) was a Federation Class F shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1455,
+   "i": 1456,
    "n": "Copernicus",
    "r": "NCC-1701⁄12",
    "st": "Active",
@@ -31499,7 +31512,7 @@
    "intro": "The Copernicus (NCC-1701⁄12) was a Federation shuttlecraft that was in service with Starfleet in the late 23rd century, attached to the . Copernicus was the second shuttle to be labeled with the registry NCC-1701⁄12 in 2269."
   },
   {
-   "i": 1456,
+   "i": 1457,
    "n": "Coqqor's ship",
    "st": "Active",
    "d": "2381",
@@ -31513,7 +31526,7 @@
    "intro": "Coqqor's ship was a type of Chalnoth starship operated by Coqqor during the early 2380s."
   },
   {
-   "i": 1457,
+   "i": 1458,
    "n": "Cosmic Duchess",
    "st": "Active",
    "d": "2382",
@@ -31525,7 +31538,7 @@
    "intro": "The Cosmic Duchess was an interstellar cruise ship in operation during the late 24th century."
   },
   {
-   "i": 1458,
+   "i": 1459,
    "n": "Cube 858779",
    "st": "Active",
    "d": "2381",
@@ -31537,7 +31550,7 @@
    "intro": "Cube 858779 was a Borg cube that was in operation during the late 24th century."
   },
   {
-   "i": 1459,
+   "i": 1460,
    "n": "Curie",
    "r": "NCC-1701/15",
    "st": "Active",
@@ -31551,7 +31564,7 @@
    "intro": "The Curie (NCC-1701/15) was a Stamets-type Federation shuttlecraft in service to Starfleet in the 23rd century. It was attached to the ."
   },
   {
-   "i": 1460,
+   "i": 1461,
    "n": "D'Var",
    "st": "Active",
    "d": "2259",
@@ -31564,7 +31577,7 @@
    "intro": "The D'Var was an Orion science vessel that was in service in 2259. The ship's captain was Harr Caras. One of his crew was Astrea Tendi, the great-grandmother of 24th century Starfleet officer D'Vana Tendi."
   },
   {
-   "i": 1461,
+   "i": 1462,
    "n": "DSC-21",
    "r": "DSC-21",
    "st": "Destroyed",
@@ -31579,7 +31592,7 @@
    "intro": "DSC-21 was a UFP-02 type Federation shuttlecraft operated by Starfleet in the late 32nd century. It was attached to the ."
   },
   {
-   "i": 1462,
+   "i": 1463,
    "n": "DSC-44",
    "r": "DSC-03",
    "st": "Abandoned",
@@ -31594,7 +31607,7 @@
    "intro": "DSC-44 was a 32nd century Federation shuttlecraft operated by Starfleet. This shuttle was assigned to the ."
   },
   {
-   "i": 1463,
+   "i": 1464,
    "n": "DSC-65",
    "r": "DSC-65",
    "st": "Active",
@@ -31609,7 +31622,7 @@
    "intro": "DSC-65 was a Federation shuttlecraft operated by Starfleet in the late 32nd century. It was attached to the ."
   },
   {
-   "i": 1464,
+   "i": 1465,
    "n": "Da Vinci",
    "r": "SB4-0314⁄2",
    "st": "Recovered",
@@ -31623,7 +31636,7 @@
    "intro": "The da Vinci (SB4-0314⁄2) was a Federation Class F shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to Starbase 4."
   },
   {
-   "i": 1465,
+   "i": 1466,
    "n": "Damar's attack ship",
    "st": "Destroyed",
    "d": "2375",
@@ -31635,7 +31648,7 @@
    "intro": "Damar's attack ship, formerly Luaran's attack ship, was a Jem'Hadar attack ship commanded by Luaran in 2375."
   },
   {
-   "i": 1466,
+   "i": 1467,
    "n": "Deep Space 2",
    "st": "Active",
    "d": "2324",
@@ -31651,7 +31664,7 @@
    "intro": "Deep Space 2, abbreviated as DS2, was a Federation deep space station that was in service with Starfleet in the mid-23rd century."
   },
   {
-   "i": 1467,
+   "i": 1468,
    "n": "Deep Space 23",
    "st": "Active",
    "d": "2384",
@@ -31664,7 +31677,7 @@
    "intro": "Deep Space 23 was a Federation starbase that was in service with Starfleet in the late 24th century."
   },
   {
-   "i": 1468,
+   "i": 1469,
    "n": "Deep Space 6",
    "st": "Active",
    "d": "3196",
@@ -31680,7 +31693,7 @@
    "intro": "Deep Space 6, abbreviated as DS6, was a Federation deep space station in service with Starfleet. This base was located in the Beta Quadrant."
   },
   {
-   "i": 1469,
+   "i": 1470,
    "n": "Defense drone",
    "c": -1,
    "f": "none",
@@ -31689,7 +31702,7 @@
    "intro": "A Defense Drone was a type of armed, atmosphere capable, robotic spacecraft that were known to be in use by the Confederation of Earth around the turn of the 25th Century in an alternate timeline."
   },
   {
-   "i": 1470,
+   "i": 1471,
    "n": "ECS Fortunate",
    "r": "ECS-2801",
    "st": "Active",
@@ -31704,7 +31717,7 @@
    "intro": "The ECS Fortunate (ECS-2801) was a United Earth cargo freighter that was in service with the Earth Cargo Service in the early to mid-22nd century. The vessel had a crew complement of twenty-three. In 2151, the Fortunate was commanded by Captain Keene. Matthew Ryan served as her first officer prior to 2151."
   },
   {
-   "i": 1471,
+   "i": 1472,
    "n": "Earth spacedocks",
    "st": "Active",
    "d": "2154",
@@ -31717,7 +31730,7 @@
    "intro": "A station in close orbit around Earth. The OV-165 space shuttle could dock and be fueled on this station. ( opening titles)"
   },
   {
-   "i": 1472,
+   "i": 1473,
    "n": "Einstein",
    "r": "NCC-1701⁄6",
    "st": "Destroyed",
@@ -31731,7 +31744,7 @@
    "intro": "The Einstein (NCC-1701⁄6) was a Federation Class F shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1473,
+   "i": 1474,
    "n": "Elysian Kingdom",
    "c": -1,
    "f": "none",
@@ -31740,7 +31753,7 @@
    "intro": "The Elysian Kingdom was a starship that appeared as a \"planet\", or rather a flat disc of land possessing a breathable atmosphere, gravity, and lifeforms seemingly in defiance of the laws of physics. Its surface was a re-creation of the eponymous kingdom from the children's fantasy book The Kingdom of Elysian by Benny Russell, complete with faeries and magic. From the ground, it appeared to have a regular day-night cycle and a moon. The unusual composition of its atmosphere prevented detailed sensor readings of the ship, though it was observed to move under its own power."
   },
   {
-   "i": 1474,
+   "i": 1475,
    "n": "Epsilon-5",
    "c": -1,
    "f": "none",
@@ -31749,7 +31762,7 @@
    "intro": "In 2262, Carol Marcus and David Marcus, her and James T. Kirk's son, were due to spend a weekend with Kirk before they departed for Epsilon-5. However, Kirk postponed their meeting to attend a Future Federation Leaders retreat, and was subsequently delayed by the discovery of the . Carol then decided they would leave without him."
   },
   {
-   "i": 1475,
+   "i": 1476,
    "n": "Escape pod",
    "c": -1,
    "f": "none",
@@ -31761,7 +31774,7 @@
    "desc": "Rettungsmittel"
   },
   {
-   "i": 1476,
+   "i": 1477,
    "n": "Escape pod 10",
    "r": "10",
    "st": "Active",
@@ -31775,7 +31788,7 @@
    "intro": "Escape pod 10 was an escape pod attached to the in the mid-24th century. This spacecraft was housed in one of the shuttlebays aboard this starship."
   },
   {
-   "i": 1477,
+   "i": 1478,
    "n": "Escape pod 17",
    "r": "17",
    "st": "Active",
@@ -31789,7 +31802,7 @@
    "intro": "Escape pod 17 was an escape pod attached to the in the mid-24th century. This spacecraft was housed in one of the shuttlebays aboard this starship."
   },
   {
-   "i": 1478,
+   "i": 1479,
    "n": "Eternal Gallery and Archive",
    "st": "Active",
    "d": "3196",
@@ -31803,7 +31816,7 @@
    "intro": "The Eternal Gallery and Archive, usually simply called the Archive or the Eternal Archive, was an interstellar library and repository that operated from at least the 23rd to the 32nd centuries. It was located on a large space station that changed location approximately every fifty years."
   },
   {
-   "i": 1479,
+   "i": 1480,
    "n": "Faraday",
    "r": "01",
    "st": "Active",
@@ -31817,7 +31830,7 @@
    "intro": "The Faraday was a Type 18 Federation shuttlepod in service to Starfleet during the 24th century. It was attached to the . It was shuttlepod 01."
   },
   {
-   "i": 1480,
+   "i": 1481,
    "n": "Federation Headquarters",
    "st": "Active",
    "d": "33rd century",
@@ -31833,7 +31846,7 @@
    "intro": "Federation Headquarters (Federation HQ or FHQ) was the administrative headquarters of the United Federation of Planets. Considered the Federation's home planet, Federation Headquarters was located on Earth until the 31st century."
   },
   {
-   "i": 1481,
+   "i": 1482,
    "n": "Fictional spacecraft",
    "c": -1,
    "f": "federation",
@@ -31842,7 +31855,7 @@
    "intro": "Fictional spacecraft were those that existed only in fictional settings, such as artistic works, bluffs, and speculation. Further examples include illusory or holographic spacecraft."
   },
   {
-   "i": 1482,
+   "i": 1483,
    "n": "Fraddock's transport ship",
    "st": "Active",
    "d": "2151",
@@ -31855,7 +31868,7 @@
    "intro": "Fraddock's transport ship was a type of small 22nd century transport ship operated by Captain Fraddock."
   },
   {
-   "i": 1483,
+   "i": 1484,
    "n": "Friendship 7",
    "st": "Active",
    "d": "1962",
@@ -31868,7 +31881,7 @@
    "intro": "Friendship 7 was an American space capsule operated by NASA for its Project Mercury. It was the agency's first manned orbital mission. The pilot on this flight was astronaut John Glenn."
   },
   {
-   "i": 1484,
+   "i": 1485,
    "n": "Galactic starship design",
    "c": -1,
    "f": "none",
@@ -31877,7 +31890,7 @@
    "intro": "A galactic starship design was a starship design known to those in the Milky Way Galaxy."
   },
   {
-   "i": 1485,
+   "i": 1486,
    "n": "Galileo",
    "r": "NCC-1701/7",
    "st": "Destroyed",
@@ -31891,7 +31904,7 @@
    "intro": "The Galileo was a Stamets-type Federation shuttlecraft in service to Starfleet in the mid-23rd century. It was attached to the , with the number 7."
   },
   {
-   "i": 1486,
+   "i": 1487,
    "n": "Galileo",
    "r": "NCC-1701⁄7",
    "st": "Destroyed",
@@ -31909,7 +31922,7 @@
    "img": "img2"
   },
   {
-   "i": 1487,
+   "i": 1488,
    "n": "Galileo",
    "r": "NCC-1701 ⁄ 7",
    "st": "Destroyed",
@@ -31923,7 +31936,7 @@
    "intro": "The Galileo (NCC-1701⁄7) was a Federation Class F shuttlecraft that was in service to Starfleet in the mid-23rd century, attached to the . Galileo was the successor to a shuttle of the same name and hull number."
   },
   {
-   "i": 1488,
+   "i": 1489,
    "n": "Galileo II",
    "r": "NCC-1701⁄7",
    "st": "Active",
@@ -31937,7 +31950,7 @@
    "intro": "The Galileo II (NCC-1701⁄7) was a Federation Class F shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the . Despite the name, there were at least three shuttles named Galileo attached to the Enterprise before this one."
   },
   {
-   "i": 1489,
+   "i": 1490,
    "n": "Geronimo",
    "r": "NCC-7901",
    "st": "Active",
@@ -31952,7 +31965,7 @@
    "intro": "The Geronimo (NCC-7901), also identified as \"shuttlecraft 12648\", was a 23rd century Federation shuttlecraft that was in service in the 2250s. This type of shuttlecraft had a large aft section with dorsal mounted nacelles. This type of shuttle was protected by blast shields."
   },
   {
-   "i": 1490,
+   "i": 1491,
    "n": "Hemshir",
    "c": -1,
    "f": "none",
@@ -31961,7 +31974,7 @@
    "intro": "The Hemshir was a cargo cruiser in operation during the late 32nd century."
   },
   {
-   "i": 1491,
+   "i": 1492,
    "n": "Hermes",
    "st": "Active",
    "d": "2402",
@@ -31974,7 +31987,7 @@
    "intro": "The Hermes was a Federation Type 14 shuttlecraft in service to Starfleet during the early 25th century."
   },
   {
-   "i": 1492,
+   "i": 1493,
    "n": "Holographic spacecraft",
    "c": -1,
    "f": "dominion",
@@ -31983,7 +31996,7 @@
    "intro": "The following is a list of spacecraft depicted in holographic form (or simulations of a similar nature)."
   },
   {
-   "i": 1493,
+   "i": 1494,
    "n": "IKS Amar",
    "st": "Destroyed",
    "d": "2270s",
@@ -31997,7 +32010,7 @@
    "intro": "The IKS Amar was a Klingon battle cruiser that was in service with the Klingon Imperial Fleet in the late 23rd century."
   },
   {
-   "i": 1494,
+   "i": 1495,
    "n": "IKS B'Moth",
    "st": "Disabled",
    "d": "2373",
@@ -32011,7 +32024,7 @@
    "intro": "The IKS B'Moth was a Klingon battle cruiser that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1495,
+   "i": 1496,
    "n": "IKS Bortas",
    "st": "Active",
    "d": "2152",
@@ -32024,7 +32037,7 @@
    "intro": "The IKS Bortas was a Klingon battle cruiser that was in service with the Klingon Imperial Fleet in the mid-22nd century. In 2152, the Bortas was under the command of Duras, son of Toral."
   },
   {
-   "i": 1496,
+   "i": 1497,
    "n": "IKS Bortas",
    "st": "Active",
    "d": "2369",
@@ -32038,7 +32051,7 @@
    "intro": "The IKS Bortas was a Klingon attack cruiser that was in service with the Klingon Defense Force in the mid-24th century."
   },
   {
-   "i": 1497,
+   "i": 1498,
    "n": "IKS Buruk",
    "st": "Active",
    "d": "2375",
@@ -32051,7 +32064,7 @@
    "intro": "The IKS Buruk was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the mid-24th century."
   },
   {
-   "i": 1498,
+   "i": 1499,
    "n": "IKS Ch'Tang",
    "st": "Active",
    "d": "2375",
@@ -32064,7 +32077,7 @@
    "intro": "The IKS Ch'Tang was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1499,
+   "i": 1500,
    "n": "IKS Che'Ta'",
    "st": "Active",
    "d": "2381",
@@ -32077,7 +32090,7 @@
    "intro": "The IKS Che'Ta was a Klingon Bird-of-Prey in service with the Klingon Defense Force and briefly Nova Fleet during the late 24th century."
   },
   {
-   "i": 1500,
+   "i": 1501,
    "n": "IKS Devisor",
    "st": "Active",
    "d": "2269",
@@ -32091,7 +32104,7 @@
    "intro": "The IKS Devisor was a Klingon battle cruiser that was in service with the Klingon Imperial Fleet during the late 2260s."
   },
   {
-   "i": 1501,
+   "i": 1502,
    "n": "IKS Drovana",
    "st": "Active",
    "d": "2372",
@@ -32105,7 +32118,7 @@
    "intro": "The IKS Drovana was a Klingon attack cruiser that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1502,
+   "i": 1503,
    "n": "IKS Fek'lhr",
    "st": "Active",
    "d": "2375",
@@ -32118,7 +32131,7 @@
    "intro": "The IKS Fek'lhr was a Klingon warship that was in service with the Klingon Defense Force in the late 24th century. Fek'lhr fought in the Dominion War."
   },
   {
-   "i": 1503,
+   "i": 1504,
    "n": "IKS Gr'oth",
    "st": "Active",
    "d": "2268",
@@ -32132,7 +32145,7 @@
    "intro": "The IKS Gr'oth was a Klingon D-7 battlecruiser that was in service with the Klingon Imperial Fleet in the mid-23rd century. In 2268, the Gr'oth was under the command of Captain Koloth. The starship's first officer was Korax."
   },
   {
-   "i": 1504,
+   "i": 1505,
    "n": "IKS Hegh'ta",
    "st": "Active",
    "d": "2368",
@@ -32145,7 +32158,7 @@
    "intro": "The IKS Hegh'ta was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the mid-24th century. In 2367, the Hegh'ta was under the command of Captain Kurn."
   },
   {
-   "i": 1505,
+   "i": 1506,
    "n": "IKS Hor'Cha",
    "st": "Active",
    "d": "2375",
@@ -32158,7 +32171,7 @@
    "intro": "The IKS Hor'Cha was a Klingon warship that was in service with the Klingon Defense Force in the late 24th century. This ship was mentioned in a simulation created by Species 8472, during their re-creation of Starfleet Headquarters in 2375. In the simulation Commander Valerie Archer was assigned to the Hor'Cha as its first officer."
   },
   {
-   "i": 1506,
+   "i": 1507,
    "n": "IKS K'mpec",
    "st": "Active",
    "d": "2375",
@@ -32171,7 +32184,7 @@
    "intro": "The IKS K'mpec was a Klingon warship that was in service with the Klingon Defense Force in the late 24th century. K'mpec fought in the Dominion War."
   },
   {
-   "i": 1507,
+   "i": 1508,
    "n": "IKS Ki'tang",
    "st": "Active",
    "d": "2375",
@@ -32184,7 +32197,7 @@
    "intro": "The IKS Ki'tang was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century. In the mid-2370s, the Ki'tang was involved in the Dominion War, and later participated in the second Battle of Chin'toka in 2375."
   },
   {
-   "i": 1508,
+   "i": 1509,
    "n": "IKS Klothos",
    "st": "Active",
    "d": "2269",
@@ -32198,7 +32211,7 @@
    "intro": "The IKS Klothos was a Klingon battle cruiser that was in service with the Klingon Imperial Fleet during the latter half of the 23rd century."
   },
   {
-   "i": 1509,
+   "i": 1510,
    "n": "IKS Koraga",
    "st": "Destroyed",
    "d": "2375",
@@ -32212,7 +32225,7 @@
    "intro": "The IKS Koraga was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1510,
+   "i": 1511,
    "n": "IKS Korinar",
    "st": "Active",
    "d": "2372",
@@ -32225,7 +32238,7 @@
    "intro": "The IKS Korinar was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1511,
+   "i": 1512,
    "n": "IKS Krtas",
    "st": "Destroyed",
    "d": "2382",
@@ -32238,7 +32251,7 @@
    "intro": "The IKS Krtas was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century. It was a part of Relga's fleet."
   },
   {
-   "i": 1512,
+   "i": 1513,
    "n": "IKS M'Char",
    "st": "Active",
    "d": "2372",
@@ -32251,7 +32264,7 @@
    "intro": "The IKS M'Char was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1513,
+   "i": 1514,
    "n": "IKS Maht-H'a",
    "st": "Active",
    "d": "2369",
@@ -32265,7 +32278,7 @@
    "intro": "The IKS Maht-H'a was a Klingon attack cruiser that was in service with the Klingon Defense Force in the mid-24th century. The Maht-H'a was commanded by Captain Nu'Daq."
   },
   {
-   "i": 1514,
+   "i": 1515,
    "n": "IKS Malpara",
    "st": "Destroyed",
    "d": "2375",
@@ -32278,7 +32291,7 @@
    "intro": "The IKS Malpara was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force during the late 24th century."
   },
   {
-   "i": 1515,
+   "i": 1516,
    "n": "IKS Negh'Var",
    "st": "Active",
    "d": "2373",
@@ -32292,7 +32305,7 @@
    "intro": "The IKS Negh'Var was a warship that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1516,
+   "i": 1517,
    "n": "IKS Ning'tao",
    "st": "Destroyed",
    "d": "2375",
@@ -32305,7 +32318,7 @@
    "intro": "The IKS Ning'tao was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force during the late 24th century."
   },
   {
-   "i": 1517,
+   "i": 1518,
    "n": "IKS Orantho",
    "st": "Active",
    "d": "2375",
@@ -32318,7 +32331,7 @@
    "intro": "The IKS Orantho was a Klingon Bird-of-Prey that served with the Klingon Defense Force in the late 24th century. The Orantho was one of the five ships in General Martok's raiding party of 2375."
   },
   {
-   "i": 1518,
+   "i": 1519,
    "n": "IKS P'Rang",
    "st": "Active",
    "d": "2365",
@@ -32332,7 +32345,7 @@
    "intro": "The IKS P'Rang was a Klingon cruiser that was in service with the Klingon Defense Force in the mid-24th century."
   },
   {
-   "i": 1519,
+   "i": 1520,
    "n": "IKS Pagh",
    "st": "Active",
    "d": "2365",
@@ -32348,7 +32361,7 @@
    "desc": "fictional alien spacecraft"
   },
   {
-   "i": 1520,
+   "i": 1521,
    "n": "IKS Par'tok",
    "st": "Active",
    "d": "2374",
@@ -32362,7 +32375,7 @@
    "intro": "The IKS Par'tok was a Klingon cargo vessel that was in service with the Klingon Defense Force during the late 24th century."
   },
   {
-   "i": 1521,
+   "i": 1522,
    "n": "IKS Qu'Vat",
    "st": "Active",
    "d": "2369",
@@ -32376,7 +32389,7 @@
    "intro": "The IKS Qu'Vat was a Klingon attack cruiser that was in service with the Klingon Defense Force in the mid-24th century."
   },
   {
-   "i": 1522,
+   "i": 1523,
    "n": "IKS Rotarran",
    "st": "Active",
    "d": "2375",
@@ -32389,7 +32402,7 @@
    "intro": "The IKS Rotarran was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century. The Rotarran served with distinction during the Dominion War, with General Martok using the vessel as his flagship."
   },
   {
-   "i": 1523,
+   "i": 1524,
    "n": "IKS Slivin",
    "st": "Active",
    "d": "2375",
@@ -32402,7 +32415,7 @@
    "intro": "The IKS Slivin was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1524,
+   "i": 1525,
    "n": "IKS Somraw",
    "st": "Active",
    "d": "2151",
@@ -32416,7 +32429,7 @@
    "intro": "The IKS Somraw was a Klingon scout vessel that was in service with the Klingon Imperial Fleet in the mid-22nd century."
   },
   {
-   "i": 1525,
+   "i": 1526,
    "n": "IKS T'Acog",
    "st": "Destroyed",
    "d": "2364",
@@ -32430,7 +32443,7 @@
    "intro": "The IKS T'Acog was a Klingon cruiser that was in service with the Klingon Defense Force in the mid-24th century."
   },
   {
-   "i": 1526,
+   "i": 1527,
    "n": "IKS T'Ong",
    "st": "Active",
    "d": "2365",
@@ -32444,7 +32457,7 @@
    "intro": "The IKS T'Ong was a Klingon battle cruiser that was in service to the Klingon Imperial Fleet in the late 23rd century."
   },
   {
-   "i": 1527,
+   "i": 1528,
    "n": "IKS Toh'Kaht",
    "st": "Destroyed",
    "d": "2369",
@@ -32458,7 +32471,7 @@
    "intro": "The IKS Toh'Kaht was a Klingon attack cruiser that was in service with the Klingon Defense Force in the mid-24th century."
   },
   {
-   "i": 1528,
+   "i": 1529,
    "n": "IKS Vor'nak",
    "st": "Active",
    "d": "2374",
@@ -32472,7 +32485,7 @@
    "intro": "The IKS Vor'nak was a Klingon attack cruiser that was in service with the Klingon Defense Force in the late 24th century. Vor'nak was commanded by General Tanas."
   },
   {
-   "i": 1529,
+   "i": 1530,
    "n": "IKS Vorn",
    "st": "Active",
    "d": "2367",
@@ -32485,7 +32498,7 @@
    "intro": "The IKS Vorn was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the mid-24th century."
   },
   {
-   "i": 1530,
+   "i": 1531,
    "n": "IKS Y'tem",
    "st": "Active",
    "d": "2373",
@@ -32498,7 +32511,7 @@
    "intro": "The IKS Y'tem was a Klingon Bird-of-Prey that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1531,
+   "i": 1532,
    "n": "IKS Ya'Vang",
    "st": "Active",
    "d": "2375",
@@ -32512,9 +32525,9 @@
    "intro": "The IKS Ya'Vang was a Klingon battle cruiser that was in service with the Klingon Defense Force in the late 24th century."
   },
   {
-   "i": 1532,
+   "i": 1533,
    "n": "ISS Voyager",
-   "r": "NCC-74656-A",
+   "r": "ISS-74656-AB, NCC-74656-AB",
    "st": "Active",
    "d": "2384",
    "c": -1,
@@ -32524,11 +32537,11 @@
    "cn": "Lamarr",
    "alt": true,
    "src": "ma",
-   "ma": "https://memory-alpha.fandom.com/wiki/ISS_Voyager_%28NCC-74656-A%29",
+   "ma": "https://memory-alpha.fandom.com/wiki/ISS_Voyager_%28ISS-74656-A%29",
    "intro": "The ISS Voyager (ISS-74656-A)/(NCC-74656-A) was a starship that was in service to in the late-24th century. The ship's commanding officer was Admiral ."
   },
   {
-   "i": 1533,
+   "i": 1534,
    "n": "Illusory spacecraft",
    "c": -1,
    "f": "borg",
@@ -32537,7 +32550,7 @@
    "intro": "The following is a list of fictional spacecraft of an illusory nature, namely vessels created by some form of mental illusion."
   },
   {
-   "i": 1534,
+   "i": 1535,
    "n": "Infinity",
    "st": "Destroyed",
    "d": "2384",
@@ -32551,7 +32564,7 @@
    "intro": "The Infinity was an experimental Federation support courier that was specially designed and built for a rescue mission fifty-two years into the future."
   },
   {
-   "i": 1535,
+   "i": 1536,
    "n": "Irina's ship",
    "st": "Active",
    "d": "2377",
@@ -32564,7 +32577,7 @@
    "intro": "Irina's ship was a ship which took part in the first Antarian Trans-stellar Rally in 2377. It was co-piloted by Irina and Joxom. The ship was more maneuverable than the , though it still lost to the Flyer in an impromptu race."
   },
   {
-   "i": 1536,
+   "i": 1537,
    "n": "Joshua Tree II",
    "st": "Active",
    "d": "2382",
@@ -32577,7 +32590,7 @@
    "intro": "The Joshua Tree II was a Federation Type 6A shuttlecraft operated by Starfleet during the late 24th century. It was attached to the and replaced the first Joshua Tree."
   },
   {
-   "i": 1537,
+   "i": 1538,
    "n": "Kovin's ship",
    "st": "Destroyed",
    "d": "2374",
@@ -32590,7 +32603,7 @@
    "intro": "Kovin's ship was a vessel utilized by the Entharan arms merchant named Kovin. The vessel was equipped with various offensive and defensive armaments, including photon pulse weapons, and photonic pulse emitters."
   },
   {
-   "i": 1538,
+   "i": 1539,
    "n": "Krall's command ship",
    "c": -1,
    "f": "none",
@@ -32600,7 +32613,7 @@
    "intro": "Krall's command ship was a ship piloted through Yorktown by Krall in 2263 of the ."
   },
   {
-   "i": 1539,
+   "i": 1540,
    "n": "Kronos One",
    "st": "Unknown",
    "sd": "Preserved",
@@ -32618,7 +32631,7 @@
    "desc": "fictional spacecraft"
   },
   {
-   "i": 1540,
+   "i": 1541,
    "n": "Lucas",
    "st": "Active",
    "d": "2266",
@@ -32631,7 +32644,7 @@
    "intro": "The Lucas was a small 23rd century Federation class J cargo ship that was utilized as a cadet training ship by Starfleet in 2266."
   },
   {
-   "i": 1541,
+   "i": 1542,
    "n": "Mirror universe starships",
    "c": -1,
    "f": "none",
@@ -32641,7 +32654,7 @@
    "intro": "de:Liste von Schiffen im Spiegeluniversum"
   },
   {
-   "i": 1542,
+   "i": 1543,
    "n": "NCC-1701/12",
    "r": "NCC-1701⁄12",
    "st": "Destroyed",
@@ -32655,7 +32668,7 @@
    "intro": "NCC-1701⁄12 was a Federation shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1543,
+   "i": 1544,
    "n": "NCC-1701/12",
    "r": "NCC-1701⁄12",
    "st": "Active",
@@ -32669,7 +32682,7 @@
    "intro": "NCC-1701⁄12 was a Federation Stamets-type shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1544,
+   "i": 1545,
    "n": "NCC-1701/3",
    "r": "NCC-1701⁄3",
    "st": "Active",
@@ -32683,7 +32696,7 @@
    "intro": "NCC-1701⁄3 was a Federation shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1545,
+   "i": 1546,
    "n": "NCC-1701/4",
    "r": "NCC-1701⁄4",
    "st": "Active",
@@ -32697,7 +32710,7 @@
    "intro": "NCC-1701⁄4 was a Federation shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1546,
+   "i": 1547,
    "n": "NCC-1701/9",
    "r": "NCC-1701⁄9",
    "st": "Active",
@@ -32711,7 +32724,7 @@
    "intro": "NCC-1701⁄9 was a Federation Class F shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1547,
+   "i": 1548,
    "n": "NCC-1701\\5A",
    "r": "NCC-1701\\5A",
    "st": "Destroyed",
@@ -32725,7 +32738,7 @@
    "intro": "NCC-1701\\5A was the registry of a Starfleet aqua-shuttle that was attached to the Federation starship during the mid-23rd century."
   },
   {
-   "i": 1548,
+   "i": 1549,
    "n": "NCC-31720",
    "r": "NCC-31720",
    "st": "Active",
@@ -32740,7 +32753,7 @@
    "intro": "The NCC-31720 was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1549,
+   "i": 1550,
    "n": "NES-1701",
    "r": "NES-1701",
    "st": "Active",
@@ -32754,7 +32767,7 @@
    "intro": "NES-1701 was the registry number of a 23rd century Federation starship."
   },
   {
-   "i": 1550,
+   "i": 1551,
    "n": "Narj's Miraculous Menagerarium",
    "c": -1,
    "f": "none",
@@ -32763,7 +32776,7 @@
    "intro": "Narj's Miraculous Menagerarium was a menagerie owned by Narj in the late 24th century. Located in a space station above a planet, it was once voted one of the top thousand menageries in the quadrant. The menagerie housed an extensive collection of dangerous lifeforms, of which the Pyrithian swamp gobblers were the most lucrative attractions. Despite the dangers its exhibits posed if they were to escape, the station operated under a strict no weapons policy."
   },
   {
-   "i": 1551,
+   "i": 1552,
    "n": "Nova One",
    "st": "Destroyed",
    "d": "2381",
@@ -32777,7 +32790,7 @@
    "intro": "The Nova One was a small independent starship designed and operated by Nick Locarno during the early 2380s."
   },
   {
-   "i": 1552,
+   "i": 1553,
    "n": "Outpost",
    "c": -1,
    "f": "none",
@@ -32786,7 +32799,7 @@
    "intro": "An outpost or outpost station was a fixed installation located in a remote or frontier region. Such bases were established for various purposes, for example border defense or scientific research."
   },
   {
-   "i": 1553,
+   "i": 1554,
    "n": "Picasso",
    "r": "SB11-1201⁄1",
    "st": "Active",
@@ -32800,7 +32813,7 @@
    "intro": "The Picasso (SB11-1201⁄1) was a Federation Class F shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to Starbase 11 in the 2260s."
   },
   {
-   "i": 1554,
+   "i": 1555,
    "n": "Pikaru",
    "st": "Active",
    "d": "3196",
@@ -32816,7 +32829,7 @@
    "intro": "Pikaru, also referred to as Pikaru Settlement, was a Federation outpost in the Beta Quadrant operated by Starfleet during the 32nd century. It was located on the surface of a planet that experienced level-3 sandstorms."
   },
   {
-   "i": 1555,
+   "i": 1556,
    "n": "President of United Earth's shuttle",
    "st": "Active",
    "d": "3190",
@@ -32828,7 +32841,7 @@
    "intro": "The President of United Earth's shuttle was a United Earth vessel in the 32nd century."
   },
   {
-   "i": 1556,
+   "i": 1557,
    "n": "Probe",
    "c": -1,
    "f": "none",
@@ -32837,7 +32850,7 @@
    "intro": "A probe, space probe, or interstellar probe was an automated spacecraft used to gather information. Probes were often used for tasks or environments that were not well suited for manned-missions."
   },
   {
-   "i": 1557,
+   "i": 1558,
    "n": "Probe casing",
    "c": -1,
    "f": "none",
@@ -32846,7 +32859,7 @@
    "intro": "A probe casing was the outer shell of a probe."
   },
   {
-   "i": 1558,
+   "i": 1559,
    "n": "Quantometer probe",
    "c": -1,
    "f": "none",
@@ -32855,7 +32868,22 @@
    "intro": "In 2370, Jadzia Dax asked Deep Space 9's computer to activate a quantometer probe."
   },
   {
-   "i": 1559,
+   "i": 1560,
+   "n": "Raging Queen",
+   "r": "NCC-42264",
+   "st": "Active",
+   "d": "2374",
+   "c": -1,
+   "f": "federation",
+   "own": "Federation",
+   "op": "Starfleet",
+   "cn": "Curry",
+   "src": "ma",
+   "ma": "https://memory-alpha.fandom.com/wiki/Raging_Queen",
+   "intro": "The Raging Queen (NCC-42264) was a 24th century Federation starship operated by Starfleet. It fought in the Dominion War."
+  },
+  {
+   "i": 1561,
    "n": "Relay 87 A",
    "st": "Active",
    "d": "2293",
@@ -32871,7 +32899,7 @@
    "intro": "Relay 87 A was a Federation communication relay station that was in service with Starfleet in the late 23rd century."
   },
   {
-   "i": 1560,
+   "i": 1562,
    "n": "Relay Station 6110",
    "st": "Active",
    "d": "2369",
@@ -32887,7 +32915,7 @@
    "intro": "Relay Station 6110 was a Federation communication relay station that was in service with Starfleet in the mid-24th century. This outpost was located somewhere in the Alpha or Beta Quadrant."
   },
   {
-   "i": 1561,
+   "i": 1563,
    "n": "Retribution",
    "st": "Destroyed",
    "d": "2381",
@@ -32900,7 +32928,7 @@
    "intro": "The Retribution was an Orion destroyer that belonged to House Tendi during the late 24th century. By 2381, it was in such a state of disrepair that most, if not all, systems had failed either on their own or due to dependencies, leaving it derelict and non-functional."
   },
   {
-   "i": 1562,
+   "i": 1564,
    "n": "Rev-1",
    "st": "Destroyed",
    "d": "2385",
@@ -32913,7 +32941,7 @@
    "intro": "The Rev-1 was a Vau N'Akat warship constructed at Asencia's command, after she usurped control of Solum in 2384. It was the first of an advanced new class of vessels that incorporated temporal technologies obtained via thoughts forcibly extracted from Wesley Crusher. The vessel was completed in a very short time within a temporal accelerant vault."
   },
   {
-   "i": 1563,
+   "i": 1565,
    "n": "SB4-0377/5",
    "r": "SB4-0377⁄5",
    "st": "Active",
@@ -32927,7 +32955,7 @@
    "intro": "The SB4-0377⁄5 was a Federation Stamets type shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to Starbase 4."
   },
   {
-   "i": 1564,
+   "i": 1566,
    "n": "SS Columbia",
    "r": "NC 1540-J",
    "st": "Destroyed",
@@ -32941,7 +32969,7 @@
    "intro": "The SS Columbia (NC 1540-J) was a 23rd century Federation survey ship. The ship was launched from Earth and disappeared in 2236."
   },
   {
-   "i": 1565,
+   "i": 1567,
    "n": "Sacagawea",
    "st": "Destroyed",
    "d": "2384",
@@ -32955,7 +32983,21 @@
    "intro": "The Sacagawea was the diplomatic shuttle that carried Gwyndala to Solum."
   },
   {
-   "i": 1566,
+   "i": 1568,
+   "n": "Sadagar",
+   "r": "NCC-1701/5",
+   "st": "Abandoned",
+   "d": "2261",
+   "c": 558,
+   "f": "federation",
+   "own": "Federation",
+   "op": "Starfleet",
+   "src": "ma",
+   "ma": "https://memory-alpha.fandom.com/wiki/Sadagar",
+   "intro": "The Sadagar (NCC-1701/5) was a Stamets-type Federation shuttlecraft in service to Starfleet during the 23rd century. It was attached to the , with the number 5."
+  },
+  {
+   "i": 1569,
    "n": "Sanctuary of P'Jem",
    "st": "Destroyed",
    "d": "2152",
@@ -32970,7 +33012,7 @@
    "intro": "The Sanctuary of P'Jem, or simply P'Jem, was a Vulcan monastery on the northern hemisphere of the planet P'Jem. This planet was located in the Alpha Quadrant and was near the Andorian system. The outpost was destroyed in 2152 due to the Vulcan High Command misusing it for illicit surveillance of the Andorian Empire."
   },
   {
-   "i": 1567,
+   "i": 1570,
    "n": "Saowin's shuttle",
    "c": -1,
    "f": "none",
@@ -32979,7 +33021,7 @@
    "intro": "Saowin's shuttle was a shuttle that Saowin used to visit the Think Tank."
   },
   {
-   "i": 1568,
+   "i": 1571,
    "n": "Sarcophagus",
    "st": "Destroyed",
    "d": "2256",
@@ -32993,7 +33035,7 @@
    "desc": "fictional Klingon starship in the Star Trek universe"
   },
   {
-   "i": 1569,
+   "i": 1572,
    "n": "Science Station 0912",
    "st": "Active",
    "d": "2369",
@@ -33005,7 +33047,7 @@
    "intro": "Science Station 0912 was a Federation scientific outpost operational in the late 24th century. This outpost was located in the Beta Quadrant."
   },
   {
-   "i": 1570,
+   "i": 1573,
    "n": "Setar",
    "r": "NCC-1631⁄4",
    "st": "Active",
@@ -33019,7 +33061,7 @@
    "intro": "The Setar (NCC-1631⁄4) was a Federation Class F shuttlecraft that was in service with Starfleet in the mid-23rd century, attached to the ."
   },
   {
-   "i": 1571,
+   "i": 1574,
    "n": "Sh'Rel",
    "st": "Active",
    "d": "2259",
@@ -33032,7 +33074,7 @@
    "intro": "The Sh'Rel was a Vulcan starship that was in service during the mid-23rd century of an alternate timeline."
   },
   {
-   "i": 1572,
+   "i": 1575,
    "n": "Shuttlecraft 3",
    "r": "3",
    "st": "Active",
@@ -33046,7 +33088,7 @@
    "intro": "Shuttlecraft 03 was a Federation Type 4 shuttlecraft operated by Starfleet."
   },
   {
-   "i": 1573,
+   "i": 1576,
    "n": "Sky machine",
    "c": -1,
    "f": "none",
@@ -33055,7 +33097,7 @@
    "intro": "\"Sky machine\" was the term that the Shore Leave Planet's master computer used to describe starships visiting its world, including the ."
   },
   {
-   "i": 1574,
+   "i": 1577,
    "n": "Space station",
    "c": -1,
    "f": "none",
@@ -33066,7 +33108,7 @@
    "desc": "orbital space station appearing in the Star Trek multiverse"
   },
   {
-   "i": 1575,
+   "i": 1578,
    "n": "Spike",
    "c": -1,
    "f": "none",
@@ -33075,7 +33117,7 @@
    "intro": "Spike was Renée Picard's nickname for OV-165. She called the ship that for its aerospike engines."
   },
   {
-   "i": 1576,
+   "i": 1579,
    "n": "Starbase",
    "c": -1,
    "f": "federation",
@@ -33086,7 +33128,7 @@
    "desc": "science fiction concept"
   },
   {
-   "i": 1577,
+   "i": 1580,
    "n": "Starbase 13",
    "st": "Active",
    "d": "2324",
@@ -33102,7 +33144,7 @@
    "intro": "Starbase 13, abbreviated as SB13, was a Federation starbase administered by Starfleet. This base was located in the Alpha Quadrant."
   },
   {
-   "i": 1578,
+   "i": 1581,
    "n": "Starbase 15",
    "st": "Active",
    "d": "3196",
@@ -33118,7 +33160,7 @@
    "intro": "Starbase 15, abbreviated as SB15, was a Federation starbase administered by Starfleet in the Beta Quadrant."
   },
   {
-   "i": 1579,
+   "i": 1582,
    "n": "Starbase 16",
    "st": "Active",
    "d": "3195",
@@ -33134,7 +33176,7 @@
    "intro": "Starbase 16, abbreviated as SB16, was a Federation starbase administered by Starfleet. This base was located in the Alpha Quadrant."
   },
   {
-   "i": 1580,
+   "i": 1583,
    "n": "Starbase 17",
    "st": "Active",
    "d": "3196",
@@ -33150,7 +33192,7 @@
    "intro": "Starbase 17, abbreviated as SB17, was a Federation starbase administered by Starfleet. This base was located in the Alpha Quadrant."
   },
   {
-   "i": 1581,
+   "i": 1584,
    "n": "Starbase 184",
    "st": "Active",
    "d": "2293",
@@ -33163,7 +33205,7 @@
    "intro": "Starbase 184 was a Federation starbase that was administered by Starfleet in the late 23rd century."
   },
   {
-   "i": 1582,
+   "i": 1585,
    "n": "Starbase 20",
    "st": "Active",
    "d": "2259",
@@ -33176,7 +33218,7 @@
    "intro": "Starbase 20, abbreviated SB20, was a Federation starbase administered by Starfleet. This base was located in the Beta Quadrant."
   },
   {
-   "i": 1583,
+   "i": 1586,
    "n": "Starbase 245",
    "st": "Active",
    "d": "2364",
@@ -33192,7 +33234,23 @@
    "intro": "Starbase 245, abbreviated as SB245, was a Federation starbase administered by Starfleet. This starbase was located in the Alpha or Beta Quadrant."
   },
   {
-   "i": 1584,
+   "i": 1587,
+   "n": "Starbase 26",
+   "st": "Active",
+   "d": "24th century",
+   "c": -1,
+   "f": "federation",
+   "own": "Federation",
+   "op": "Starfleet",
+   "ty": [
+    "Starbase"
+   ],
+   "src": "ma",
+   "ma": "https://memory-alpha.fandom.com/wiki/Starbase_26",
+   "intro": "Starbase 26, abbreviated as SB26, was a Federation starbase that was administered by Starfleet. This base was located in the Beta Quadrant."
+  },
+  {
+   "i": 1588,
    "n": "Starbase 3",
    "st": "Active",
    "d": "3196",
@@ -33208,7 +33266,7 @@
    "intro": "Starbase 3, abbreviated as SB3, was a Federation starbase administered by Starfleet in the Beta Quadrant."
   },
   {
-   "i": 1585,
+   "i": 1589,
    "n": "Starbase 411",
    "st": "Active",
    "d": "2293",
@@ -33221,7 +33279,7 @@
    "intro": "Starbase 411 was a Federation starbase that was administered by Starfleet in the late 23rd century."
   },
   {
-   "i": 1586,
+   "i": 1590,
    "n": "Starbase 45",
    "st": "Active",
    "d": "3196",
@@ -33234,7 +33292,7 @@
    "intro": "Starbase 45 was a Federation starbase administered by Starfleet. This base was located in the Alpha Quadrant."
   },
   {
-   "i": 1587,
+   "i": 1591,
    "n": "Starbase 8",
    "st": "Active",
    "d": "3196",
@@ -33250,11 +33308,11 @@
    "intro": "Starbase 8, abbreviated as SB8, was a Federation starbase administered by Starfleet in the Beta Quadrant."
   },
   {
-   "i": 1588,
+   "i": 1592,
    "n": "Starbase J19-Alpha",
    "st": "Unknown",
    "sd": "Wrecked",
-   "d": "3195",
+   "d": "3196",
    "c": -1,
    "f": "federation",
    "own": "Federation",
@@ -33264,10 +33322,26 @@
    ],
    "src": "ma",
    "ma": "https://memory-alpha.fandom.com/wiki/Starbase_J19-Alpha",
-   "intro": "Starbase J19-Alpha was a Federation starbase operated by Starfleet in the late 32nd century. The space station was an experimental platform for developing new weapons. The was assigned to its defense."
+   "intro": "Starbase J19-Alpha was a Federation starbase operated by Starfleet in the Beta Quadrant."
   },
   {
-   "i": 1589,
+   "i": 1593,
+   "n": "Starbase K-27",
+   "st": "Active",
+   "d": "3196",
+   "c": -1,
+   "f": "federation",
+   "own": "Federation",
+   "op": "Starfleet",
+   "ty": [
+    "Starbase"
+   ],
+   "src": "ma",
+   "ma": "https://memory-alpha.fandom.com/wiki/Starbase_K-27",
+   "intro": "Starbase K-27 was a Federation starbase administered by Starfleet in the Beta Quadrant."
+  },
+  {
+   "i": 1594,
    "n": "Starbase Zetta",
    "st": "Unknown",
    "d": "2250s",
@@ -33280,7 +33354,7 @@
    "intro": "Starbase Zetta was a Federation starbase operated by Starfleet during the mid-23rd century."
   },
   {
-   "i": 1590,
+   "i": 1595,
    "n": "Starfleet Six",
    "st": "Active",
    "d": "3195",
@@ -33294,7 +33368,7 @@
    "intro": "Starfleet Six was the call sign for a 32nd century Federation shuttlecraft operated by Starfleet."
   },
   {
-   "i": 1591,
+   "i": 1596,
    "n": "Starship",
    "c": -1,
    "f": "none",
@@ -33306,7 +33380,7 @@
    "desc": "fictional spacecraft from the Star Trek universe"
   },
   {
-   "i": 1592,
+   "i": 1597,
    "n": "Starships in the Dominion War",
    "c": -1,
    "f": "none",
@@ -33315,7 +33389,7 @@
    "intro": "The following is a list of starships known to have participated in the Dominion War. This included starships operated by Starfleet, as well as the Cardassian, Klingon and Romulan Empires."
   },
   {
-   "i": 1593,
+   "i": 1598,
    "n": "Station K43",
    "st": "Active",
    "d": "2293",
@@ -33330,7 +33404,7 @@
    "intro": "Station K43 was a Federation station in the late-23rd century."
   },
   {
-   "i": 1594,
+   "i": 1599,
    "n": "Tau Ceti",
    "st": "Active",
    "d": "3191",
@@ -33345,7 +33419,7 @@
    "intro": "The Tau Ceti was a Breen Imperium warship in service during the 32nd century."
   },
   {
-   "i": 1595,
+   "i": 1600,
    "n": "Teracaq",
    "st": "Active",
    "d": "3195",
@@ -33358,7 +33432,7 @@
    "intro": "In 3195, the Teracaq was assigned to transport prisoner Caleb Mir to the V'Rilik Penal Colony on . En route, Mir overpowered the two guards and the pilot and seized the controls, incidentally sending the shuttle into an out-of-control spiral. Mir used the shuttle to connect with Federation subspace relays and ordered its computer to search for prison records of his mother, but found nothing. However, the shuttle was then caught in a tractor beam, and afterward delivered Mir to the penal colony."
   },
   {
-   "i": 1596,
+   "i": 1601,
    "n": "Terran Empire shuttlecraft",
    "c": -1,
    "f": "earth",
@@ -33368,7 +33442,7 @@
    "intro": "The shuttlecraft and shuttlepods of the Terran Empire in the mirror universe. (; )"
   },
   {
-   "i": 1597,
+   "i": 1602,
    "n": "Tieran's ship",
    "st": "Destroyed",
    "d": "2373",
@@ -33381,7 +33455,7 @@
    "intro": "Tieran's ship was a type of ship utilized by the Ilari during the late 24th century. One of these vessels was used by the Ilari tyrant Tieran, along with and Adin."
   },
   {
-   "i": 1598,
+   "i": 1603,
    "n": "Tosk's ship",
    "st": "Active",
    "d": "2369",
@@ -33395,7 +33469,7 @@
    "intro": "The Tosk's ship was a type of small spacecraft used by the during the late-24th century. Their engineering systems were equipped with arva nodes for collecting space matter and converting it into usable coladrium fuel. When in motion, the ship's engines also gave off detectable ionized L-band emissions, identical to that of the Hunters' ship."
   },
   {
-   "i": 1599,
+   "i": 1604,
    "n": "Tyrus VIIA research station",
    "st": "Active",
    "d": "2381",
@@ -33410,7 +33484,7 @@
    "intro": "The Tyrus VIIA research station was a Tyran research station located in orbit of the moon Tyrus VIIA."
   },
   {
-   "i": 1600,
+   "i": 1605,
    "n": "UEF Enterprise",
    "st": "Unknown",
    "sd": "Encountered in an alternate timeline",
@@ -33425,7 +33499,7 @@
    "intro": "The UEF Enterprise was a starship class Constitution starship operated by the United Earth Fleet in an alternate 23rd century."
   },
   {
-   "i": 1601,
+   "i": 1606,
    "n": "UFP-47",
    "r": "UFP-47",
    "st": "Active",
@@ -33440,7 +33514,7 @@
    "intro": "UFP-47 was a Federation shuttlecraft operated by Starfleet in the 33rd century."
   },
   {
-   "i": 1602,
+   "i": 1607,
    "n": "UFP-99",
    "r": "UFP-99",
    "st": "Active",
@@ -33455,7 +33529,7 @@
    "intro": "UFP-99 was a Federation shuttlecraft operated by Starfleet in the late 32nd century. At the beginning of the pathway drive program, it was fitted with the prototype drive for testing."
   },
   {
-   "i": 1603,
+   "i": 1608,
    "n": "USS Albert Einstein",
    "r": "NCC-65123",
    "st": "Active",
@@ -33469,7 +33543,7 @@
    "intro": "The USS Albert Einstein (NCC-65123) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1604,
+   "i": 1609,
    "n": "USS Alka-Celsior",
    "r": "NCC-1404",
    "st": "Decommissioned",
@@ -33484,7 +33558,7 @@
    "intro": "The USS Alka-Celsior (NCC-1404) was a Federation starship operated by Starfleet."
   },
   {
-   "i": 1605,
+   "i": 1610,
    "n": "USS Anaximander",
    "st": "Active",
    "d": "2382",
@@ -33498,7 +33572,7 @@
    "intro": "The USS Anaximander, nicknamed \"The Nax\", was a Federation starship operated by Section 31 during the 24th century."
   },
   {
-   "i": 1606,
+   "i": 1611,
    "n": "USS Antares",
    "r": "NCC-325501",
    "st": "Active",
@@ -33513,7 +33587,7 @@
    "intro": "The USS Antares (NCC-325501) was an Federation starship operated by Starfleet during the 32nd century. The ship's technology dated back to the Burn a century earlier."
   },
   {
-   "i": 1607,
+   "i": 1612,
    "n": "USS Apollo",
    "r": "NCC-50585",
    "st": "Active",
@@ -33527,7 +33601,7 @@
    "intro": "The USS Apollo (NCC-50585) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1608,
+   "i": 1613,
    "n": "USS Ark Royal",
    "r": "NCC-75922",
    "st": "Active",
@@ -33542,7 +33616,7 @@
    "intro": "The USS Ark Royal (NCC-75922) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1609,
+   "i": 1614,
    "n": "USS Artemis",
    "r": "NCC-50532",
    "st": "Active",
@@ -33556,7 +33630,7 @@
    "intro": "USS Artemis (NCC-50532) was a Federation starship that was in service with Starfleet in the mid-24th century."
   },
   {
-   "i": 1610,
+   "i": 1615,
    "n": "USS Athena",
    "r": "BNCC-392023↓",
    "st": "Active",
@@ -33571,7 +33645,7 @@
    "intro": "The USS Athena (NCC-392023) was a Federation starship operated by Starfleet in the 32nd century."
   },
   {
-   "i": 1611,
+   "i": 1616,
    "n": "USS Atlantis",
    "r": "NCC-52716",
    "st": "Active",
@@ -33585,7 +33659,7 @@
    "intro": "The USS Atlantis (NCC-52716) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1612,
+   "i": 1617,
    "n": "USS Atlantis",
    "r": "NCC-72507",
    "st": "Active",
@@ -33599,7 +33673,7 @@
    "intro": "The USS Atlantis (NCC-72507) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1613,
+   "i": 1618,
    "n": "USS Beagle",
    "st": "Destroyed",
    "d": "Prime reality!primebracket right bracket left2382",
@@ -33611,7 +33685,7 @@
    "intro": "The USS Beagle was a Earth spacecraft from an alternate quantum reality."
   },
   {
-   "i": 1614,
+   "i": 1619,
    "n": "USS Bushwacker",
    "r": "NCC-52518",
    "st": "Active",
@@ -33625,7 +33699,7 @@
    "intro": "USS Bushwacker (NCC-52518) was a Federation starship that in service with Starfleet in the mid-24th century."
   },
   {
-   "i": 1615,
+   "i": 1620,
    "n": "USS Cairo",
    "r": "NCC-42136",
    "st": "Destroyed",
@@ -33642,7 +33716,7 @@
    "desc": "Fictional starship from Star Trek with registry number NCC-42136"
   },
   {
-   "i": 1616,
+   "i": 1621,
    "n": "USS Callisto",
    "r": "NCC-65616",
    "st": "Active",
@@ -33656,7 +33730,7 @@
    "intro": "The USS Callisto (NCC-65616) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1617,
+   "i": 1622,
    "n": "USS Capricorn",
    "st": "Active",
    "d": "3195",
@@ -33670,7 +33744,7 @@
    "intro": "The USS Capricorn was a Federation starship operated by Starfleet in the 32nd century."
   },
   {
-   "i": 1618,
+   "i": 1623,
    "n": "USS Cayuga",
    "r": "NCC-1557",
    "st": "Destroyed",
@@ -33686,7 +33760,7 @@
    "intro": "The USS Cayuga (NCC-1557) was a Federation starship operated by Starfleet in the 23rd century."
   },
   {
-   "i": 1619,
+   "i": 1624,
    "n": "USS Constitution",
    "r": "NCC-1700",
    "st": "Active",
@@ -33701,7 +33775,7 @@
    "intro": "The USS Constitution (NCC-1700) was a 23rd century Federation starship operated by Starfleet. This was the prototype ship of the class."
   },
   {
-   "i": 1620,
+   "i": 1625,
    "n": "USS Copernicus",
    "r": "NCC-55632",
    "st": "Active",
@@ -33715,7 +33789,7 @@
    "intro": "The USS Copernicus (NCC-55632) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1621,
+   "i": 1626,
    "n": "USS Crimson",
    "st": "Active",
    "d": "3195",
@@ -33729,7 +33803,7 @@
    "intro": "The USS Crimson was a Federation starship operated by Starfleet in the 32nd century."
   },
   {
-   "i": 1622,
+   "i": 1627,
    "n": "USS Defiant",
    "r": "NCC-75633B, NX-74205B",
    "st": "Unknown",
@@ -33745,7 +33819,7 @@
    "intro": "The USS Defiant (NX-74205), formerly the USS Sao Paulo (NCC-75633), was a Federation starship operated by Starfleet during the 24th century. It was assigned to Deep Space 9 in the final weeks of the Dominion War. This vessel was the third known Federation starship, and the second ship of the Defiant class, to bear the name Defiant."
   },
   {
-   "i": 1623,
+   "i": 1628,
    "n": "USS Discovery",
    "r": "NCC-1031 (original, final mission), NCC-1031-A (post-refit)",
    "st": "Destroyed",
@@ -33764,7 +33838,7 @@
    "desc": "fiktives Raumschiff aus Star Trek"
   },
   {
-   "i": 1624,
+   "i": 1629,
    "n": "USS Discovery",
    "r": "NCC-63748",
    "st": "Active",
@@ -33778,7 +33852,7 @@
    "intro": "The USS Discovery (NCC-63748) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1625,
+   "i": 1630,
    "n": "USS El-Tejear",
    "r": "NCC-50587",
    "st": "Active",
@@ -33792,7 +33866,7 @@
    "intro": "The USS El-Tejear (NCC-50587) was a Federation starship operated by Starfleet during the mid-24th century."
   },
   {
-   "i": 1626,
+   "i": 1631,
    "n": "USS Elmer Fudd",
    "r": "NCC-25343",
    "st": "Active",
@@ -33806,7 +33880,7 @@
    "intro": "The USS Elmer Fudd (NCC-25343) was a 24th century Federation starship operated by Starfleet. In 2364, this starship was commanded by Mary van de Ven."
   },
   {
-   "i": 1627,
+   "i": 1632,
    "n": "USS Endeavour",
    "r": "NCC-39222",
    "st": "Active",
@@ -33820,7 +33894,7 @@
    "intro": "The USS Endeavour (NCC-39222) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1628,
+   "i": 1633,
    "n": "USS Endeavour",
    "st": "Active",
    "d": "2382",
@@ -33834,7 +33908,7 @@
    "intro": "The USS Endeavour was an Federation starship operated by Starfleet in a parallel universe during the late 24th century."
   },
   {
-   "i": 1629,
+   "i": 1634,
    "n": "USS Enterprise",
    "r": "NCC-80102-A (2396-2401), NCC-1701-G (2402-)",
    "st": "Active",
@@ -33849,7 +33923,7 @@
    "intro": "The USS Enterprise (NCC-1701-G), formerly the USS Titan (NCC-80102-A), was a Federation starship operated by Starfleet in the 24th and 25th centuries."
   },
   {
-   "i": 1630,
+   "i": 1635,
    "n": "USS Excel",
    "r": "NCC-2020",
    "st": "Active",
@@ -33864,7 +33938,7 @@
    "intro": "USS Excel (NCC-2020) was a Federation starship operated by Starfleet during the 24th century."
   },
   {
-   "i": 1631,
+   "i": 1636,
    "n": "USS Excelsior",
    "r": "NCC-0220",
    "st": "Decommissioned",
@@ -33879,7 +33953,7 @@
    "intro": "The USS Excelsior (NCC-0220) was a Federation starship operated by Starfleet."
   },
   {
-   "i": 1632,
+   "i": 1637,
    "n": "USS Excelsior",
    "r": "NCC-27445",
    "st": "Active",
@@ -33893,7 +33967,7 @@
    "intro": "The USS Excelsior (NCC-27445) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1633,
+   "i": 1638,
    "n": "USS Farouk El-Baz",
    "r": "NCC-51823",
    "st": "Active",
@@ -33907,7 +33981,7 @@
    "intro": "The USS Farouk El-Baz (NCC-51823) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1634,
+   "i": 1639,
    "n": "USS Ganymede",
    "r": "NCC-53451",
    "st": "Active",
@@ -33921,7 +33995,7 @@
    "intro": "The USS Ganymede (NCC-53451) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1635,
+   "i": 1640,
    "n": "USS Gregory Jein",
    "r": "NCC-103145",
    "st": "Unknown",
@@ -33937,7 +34011,7 @@
    "intro": "The USS Gregory Jein (NCC-103145) was a Federation starship that was service with Starfleet during the early 25th century."
   },
   {
-   "i": 1636,
+   "i": 1641,
    "n": "USS Gremlin",
    "r": "NCC-72922",
    "st": "Active",
@@ -33951,7 +34025,7 @@
    "intro": "The USS Gremlin (NCC-72922) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1637,
+   "i": 1642,
    "n": "USS Griffin",
    "r": "NCC-1067",
    "st": "Damaged",
@@ -33967,7 +34041,7 @@
    "intro": "The USS Griffin (NCC-1067) was a Federation starship operated by Starfleet during the 23rd century. For nine years, the Griffin was considered lost."
   },
   {
-   "i": 1638,
+   "i": 1643,
    "n": "USS Hanson",
    "r": "NCC-76726",
    "st": "Active",
@@ -33981,7 +34055,7 @@
    "intro": "The USS Hanson (NCC-76726) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1639,
+   "i": 1644,
    "n": "USS Hokule'a",
    "r": "NCC-52187",
    "st": "Active",
@@ -33995,7 +34069,7 @@
    "intro": "The USS Hokule'a (NCC-52187) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1640,
+   "i": 1645,
    "n": "USS Intrepid",
    "r": "NCC-1707",
    "st": "Active",
@@ -34010,7 +34084,7 @@
    "intro": "The USS Intrepid (NCC-1707) was a 23rd century Federation starship operated by Starfleet."
   },
   {
-   "i": 1641,
+   "i": 1646,
    "n": "USS Iowa",
    "st": "Unknown",
    "d": "2259",
@@ -34023,7 +34097,7 @@
    "intro": "The USS Iowa was a starship operated by United Earth during the 23rd century in an alternate timeline."
   },
   {
-   "i": 1642,
+   "i": 1647,
    "n": "USS Janaran",
    "r": "NCC-86518",
    "st": "Active",
@@ -34038,7 +34112,7 @@
    "intro": "The USS Janaran (NCC-86518) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1643,
+   "i": 1648,
    "n": "USS John F. Kennedy",
    "r": "NCC-65133",
    "st": "Active",
@@ -34052,7 +34126,7 @@
    "intro": "The USS John F. Kennedy (NCC-65133) was a 24th century Federation starship operated by Starfleet. In 2364, this starship was commanded by Tod Miles."
   },
   {
-   "i": 1644,
+   "i": 1649,
    "n": "USS Kelcie Mae",
    "r": "NCC-618",
    "st": "Active",
@@ -34067,7 +34141,7 @@
    "intro": "The USS Kelcie Mae (NCC-618) was a Federation starship operated by Starfleet during the mid-23rd century."
   },
   {
-   "i": 1645,
+   "i": 1650,
    "n": "USS Kumari",
    "r": "NCC-86610",
    "st": "Active",
@@ -34082,7 +34156,7 @@
    "intro": "The USS Kumari (NCC-86610) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1646,
+   "i": 1651,
    "n": "USS LaMar",
    "st": "Active",
    "d": "3191",
@@ -34096,7 +34170,7 @@
    "intro": "The USS LaMar was a Federation starship operated by Starfleet during the late 32nd century."
   },
   {
-   "i": 1647,
+   "i": 1652,
    "n": "USS Laser",
    "r": "NCC-21335",
    "st": "Active",
@@ -34110,7 +34184,7 @@
    "intro": "USS Laser (NCC-21335) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1648,
+   "i": 1653,
    "n": "USS Late",
    "r": "NCC-9481",
    "st": "Active",
@@ -34125,7 +34199,7 @@
    "intro": "The USS Late (NCC-9481) was a Federation starship operated by Starfleet during the 24th century."
   },
   {
-   "i": 1649,
+   "i": 1654,
    "n": "USS Lexington",
    "st": "Active",
    "d": "3195",
@@ -34139,7 +34213,7 @@
    "intro": "The USS Lexington was a Federation starship operated by Starfleet in the 32nd century."
   },
   {
-   "i": 1650,
+   "i": 1655,
    "n": "USS Locherer",
    "r": "NCC-325062",
    "st": "Active",
@@ -34154,7 +34228,7 @@
    "intro": "The USS Locherer (NCC-325062) was a Federation starship operated by Starfleet during the 32nd century."
   },
   {
-   "i": 1651,
+   "i": 1656,
    "n": "USS Maha Naree",
    "r": "NCC-90221",
    "st": "Active",
@@ -34169,7 +34243,7 @@
    "intro": "The USS Maha Naree (NCC-90221) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1652,
+   "i": 1657,
    "n": "USS Manitoba",
    "st": "Active",
    "d": "2382",
@@ -34182,7 +34256,7 @@
    "intro": "The USS Manitoba, nicknamed \"The Toba\", was a Federation starship operated by Starfleet in the 24th century."
   },
   {
-   "i": 1653,
+   "i": 1658,
    "n": "USS Manticore",
    "st": "Unknown",
    "d": "2382",
@@ -34196,7 +34270,7 @@
    "intro": "The USS Manticore was an Federation starship operated by Starfleet during the 24th century."
   },
   {
-   "i": 1654,
+   "i": 1659,
    "n": "USS Matte Fringe",
    "r": "NCC-12622",
    "st": "Active",
@@ -34210,7 +34284,7 @@
    "intro": "The USS Matte Fringe (NCC-12622) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1655,
+   "i": 1660,
    "n": "USS Mekong",
    "r": "NCC-72617",
    "st": "Abandoned",
@@ -34225,7 +34299,7 @@
    "intro": "The USS Mekong (NCC-72617) was a 24th century Federation runabout operated by Starfleet. This ship, a replacement for the , was assigned to Deep Space 9."
   },
   {
-   "i": 1656,
+   "i": 1661,
    "n": "USS Miyazaki",
    "r": "NCC-316608",
    "st": "Abandoned",
@@ -34241,7 +34315,7 @@
    "intro": "The USS Miyazaki (NCC-316608) was a 31st century Federation starship operated by Starfleet under the command of Captain from 3067 to 3069, when mechanical failures of the ship's prototype singularity drive killed the entire crew."
   },
   {
-   "i": 1657,
+   "i": 1662,
    "n": "USS Mustang",
    "r": "NCC-65543",
    "st": "Active",
@@ -34255,7 +34329,7 @@
    "intro": "The USS Mustang (NCC-65543) was a 24th century Federation starship operated by Starfleet. In 2364, this starship was commanded by Jimmy Arakaki."
   },
   {
-   "i": 1658,
+   "i": 1663,
    "n": "USS Nausicaä",
    "r": "NCC-51054",
    "st": "Active",
@@ -34269,7 +34343,7 @@
    "intro": "USS Nausicaä (NCC-51054) was a Federation starship that was in service with Starfleet in the mid-24th century."
   },
   {
-   "i": 1659,
+   "i": 1664,
    "n": "USS Neil Armstrong",
    "r": "NCC-51865",
    "st": "Active",
@@ -34283,7 +34357,7 @@
    "intro": "The USS Neil Armstrong (NCC-51865) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1660,
+   "i": 1665,
    "n": "USS Ni'Var",
    "r": "NCC-90237",
    "st": "Active",
@@ -34298,7 +34372,7 @@
    "intro": "The USS Ni'Var (NCC-90237) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1661,
+   "i": 1666,
    "n": "USS Nightwing",
    "r": "NCC-6342",
    "st": "Active",
@@ -34312,7 +34386,7 @@
    "intro": "The USS Nightwing (NCC-6342) was a 24th century Federation starship operated by Starfleet. The ship had the capacity of traveling at warp factor 7. In 2364, this starship was commanded by Captain ."
   },
   {
-   "i": 1662,
+   "i": 1667,
    "n": "USS Nimerfro",
    "st": "Active",
    "d": "2259",
@@ -34325,7 +34399,7 @@
    "intro": "The USS Nimerfro was a Federation starship operated by Starfleet during the 23rd century."
   },
   {
-   "i": 1663,
+   "i": 1668,
    "n": "USS Non Sequitur",
    "r": "NCC-12628",
    "st": "Active",
@@ -34339,7 +34413,7 @@
    "intro": "The USS Non Sequitur (NCC-12628) was a 24th century Federation starship operated by Starfleet. In 2364, Captain was the commander of this ship."
   },
   {
-   "i": 1664,
+   "i": 1669,
    "n": "USS Origin",
    "st": "Unknown",
    "d": "3195",
@@ -34352,7 +34426,7 @@
    "intro": "The USS Origin was a Federation starship operated by Starfleet during the 23rd century."
   },
   {
-   "i": 1665,
+   "i": 1670,
    "n": "USS Pablo Picasso",
    "r": "NCC-1375",
    "st": "Active",
@@ -34367,7 +34441,7 @@
    "intro": "The USS Pablo Picasso (NCC-1375) was a Federation starship operated by Starfleet during the 23rd century."
   },
   {
-   "i": 1666,
+   "i": 1671,
    "n": "USS Passaro",
    "r": "NCC-52670",
    "st": "Destroyed",
@@ -34383,7 +34457,7 @@
    "intro": "The USS Passaro (NCC-52670) was a Federation starship, formerly operated by Starfleet before it was appropriated by Nick Locarno for his Nova Fleet in the late 24th century. It was considered old and appeared to have been disused long enough for Starfleet to not notice that Locarno had stolen it. In 2381, it was commandeered and reclaimed by Lieutenant jg Beckett Mariner, but a trynar shield prevented her from escaping the Detrion system and thus returning the Passaro to Federation space. Mariner was ultimately forced to detonate a Genesis Device she had seized from Locarno and brought on board to prevent Locarno from reclaiming it, leading to the ship's destruction."
   },
   {
-   "i": 1667,
+   "i": 1672,
    "n": "USS Passaro",
    "r": "NCC-97955",
    "st": "Active",
@@ -34398,7 +34472,7 @@
    "intro": "The USS Passaro (NCC-97955) was a Federation starship in service to Starfleet during the early 25th century."
   },
   {
-   "i": 1668,
+   "i": 1673,
    "n": "USS Prodigy",
    "r": "NCC-81084",
    "st": "Active",
@@ -34413,7 +34487,7 @@
    "intro": "The USS Prodigy (NCC-81084) was a Federation starship launched in 2385. Shortly after being launched, the Attack on Mars has caused Starfleet to temporarily put its mission of exploration on hold while all the other remaining starships to be used mainly for homeworld defense for all Federation planets."
   },
   {
-   "i": 1669,
+   "i": 1674,
    "n": "USS Prometheus",
    "r": "BNX-59650↓, NX-74913↓",
    "st": "Active",
@@ -34430,7 +34504,7 @@
    "desc": "fictional spacecraft of the Star Trek multiverse"
   },
   {
-   "i": 1670,
+   "i": 1675,
    "n": "USS Puget Sound",
    "r": "NCC-65343",
    "st": "Active",
@@ -34444,7 +34518,7 @@
    "intro": "The USS Puget Sound (NCC-65343) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1671,
+   "i": 1676,
    "n": "USS Reseda",
    "st": "Active",
    "d": "2382",
@@ -34457,7 +34531,23 @@
    "intro": "The USS Reseda was a Federation starship operated by Starfleet during the late 24th century. The crew was comprised of reformed Maquis who survived the destruction of their organisation before the Dominion War."
   },
   {
-   "i": 1672,
+   "i": 1677,
+   "n": "USS Rhode Island",
+   "r": "NCC-72701/NVC-1029",
+   "st": "Unknown",
+   "sd": "Uncertain",
+   "d": "2402",
+   "c": -1,
+   "f": "federation",
+   "own": "Federation",
+   "op": "Starfleet",
+   "cn": "Nova (refit)",
+   "src": "ma",
+   "ma": "https://memory-alpha.fandom.com/wiki/USS_Rhode_Island",
+   "intro": "The USS Rhode Island (NCC-72701/NVC-1029) was a 25th century refit Federation starship operated by Starfleet in an alternate timeline."
+  },
+  {
+   "i": 1678,
    "n": "USS Riker",
    "st": "Active",
    "d": "3195",
@@ -34471,7 +34561,7 @@
    "intro": "The USS Riker was a Federation starship operated by Starfleet in the 32nd century."
   },
   {
-   "i": 1673,
+   "i": 1679,
    "n": "USS Robert Louis Stevenson",
    "r": "NCC-1781",
    "st": "Active",
@@ -34485,11 +34575,11 @@
    "intro": "The USS Robert Louis Stevenson (NCC-1781) was a 24th century Federation starship operated by Starfleet. In 2364, Captain was the commander of the ship."
   },
   {
-   "i": 1674,
+   "i": 1680,
    "n": "USS Saratoga",
    "r": "NCC-1887 (2286), NCC-31911 (2401), for museum purposes",
-   "st": "Unknown",
-   "sd": "Preserved",
+   "st": "Decommissioned",
+   "sd": ". Restored and preserved as Saratoga (NCC-31911",
    "d": "2401",
    "c": -1,
    "f": "federation",
@@ -34501,7 +34591,7 @@
    "intro": "The USS Saratoga (NCC-1887) was a 23rd century Federation starship operated by Starfleet."
   },
   {
-   "i": 1675,
+   "i": 1681,
    "n": "USS Saratoga",
    "r": "NCC-51843",
    "st": "Active",
@@ -34515,7 +34605,7 @@
    "intro": "The USS Saratoga (NCC-51843) was a 24th century Federation starship operated by Starfleet in the mid-2360s, under the command of Captain ."
   },
   {
-   "i": 1676,
+   "i": 1682,
    "n": "USS Sargasso",
    "st": "Disabled",
    "d": "3195",
@@ -34529,7 +34619,7 @@
    "intro": "The USS Sargasso was an Federation starship operated by Starfleet in the late 32nd century."
   },
   {
-   "i": 1677,
+   "i": 1683,
    "n": "USS Solkar",
    "r": "NCC-91863",
    "st": "Active",
@@ -34544,7 +34634,7 @@
    "intro": "The USS Solkar (NCC-91863) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1678,
+   "i": 1684,
    "n": "USS Stardiver",
    "st": "Destroyed",
    "d": "2260",
@@ -34557,7 +34647,7 @@
    "intro": "The USS Stardiver was a Federation solar research vessel operated by Starfleet during the 23rd century."
   },
   {
-   "i": 1679,
+   "i": 1685,
    "n": "USS Stratford",
    "st": "Destroyed",
    "d": "2314",
@@ -34570,7 +34660,7 @@
    "intro": "The USS Stratford was a Federation starship in service to Starfleet in the early 24th century."
   },
   {
-   "i": 1680,
+   "i": 1686,
    "n": "USS Sunita",
    "st": "Active",
    "d": "2262",
@@ -34583,7 +34673,7 @@
    "intro": "The USS Sunita was a Federation starship operated by Starfleet in the 23rd century."
   },
   {
-   "i": 1681,
+   "i": 1687,
    "n": "USS Thorn",
    "st": "Active",
    "d": "2262",
@@ -34597,7 +34687,7 @@
    "intro": "The USS Thorn was a Federation starship operated by Starfleet during the 23rd century."
   },
   {
-   "i": 1682,
+   "i": 1688,
    "n": "USS Ticonderoga",
    "r": "NCC-32270",
    "st": "Active",
@@ -34611,7 +34701,7 @@
    "intro": "The USS Ticonderoga (NCC-32270) was a 24th century Federation starship operated by Starfleet. In 2364, the ship's commander was Captain Itzak Arrat."
   },
   {
-   "i": 1683,
+   "i": 1689,
    "n": "USS Toronto",
    "r": "NCC-70494",
    "st": "Active",
@@ -34626,7 +34716,7 @@
    "intro": "The USS Toronto (NCC-70494) was a Federation starship operated by Starfleet in the 24th century."
   },
   {
-   "i": 1684,
+   "i": 1690,
    "n": "USS Tranquillity Base",
    "r": "NCC-16585",
    "st": "Active",
@@ -34640,7 +34730,7 @@
    "intro": "The USS Tranquillity Base (NCC-16585) was a 24th century Federation starship operated by Starfleet. In 2364, this starship was commanded by ."
   },
   {
-   "i": 1685,
+   "i": 1691,
    "n": "USS Transcendence",
    "st": "Active",
    "d": "32nd century",
@@ -34653,7 +34743,7 @@
    "intro": "The USS Transcendence was a Federation starship operated by Starfleet in the 32nd century."
   },
   {
-   "i": 1686,
+   "i": 1692,
    "n": "USS Tycho",
    "r": "NCC-65183",
    "st": "Active",
@@ -34667,7 +34757,7 @@
    "intro": "The USS Tycho (NCC-65183) was a 24th century Federation starship operated by Starfleet. In 2364, this starship was commanded by ."
   },
   {
-   "i": 1687,
+   "i": 1693,
    "n": "USS Unicorn",
    "r": "NCC-65117",
    "st": "Active",
@@ -34681,7 +34771,7 @@
    "intro": "The USS Unicorn (NCC-65117) was a 24th century Federation starship operated by Starfleet, and commanded by Captain Terry Ann."
   },
   {
-   "i": 1688,
+   "i": 1694,
    "n": "USS Vasa",
    "r": "NCC-77690",
    "st": "Active",
@@ -34696,7 +34786,7 @@
    "intro": "The USS Vasa (NCC-77690) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1689,
+   "i": 1695,
    "n": "USS Wellington",
    "r": "NCC-53421",
    "st": "Active",
@@ -34710,7 +34800,7 @@
    "intro": "The USS Wellington (NCC-53421) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1690,
+   "i": 1696,
    "n": "USS White Sands",
    "r": "NAR-1957",
    "st": "Active",
@@ -34724,7 +34814,7 @@
    "intro": "The USS White Sands (NAR-1957) was a Federation starship operated by Starfleet. In 2364, this starship was commanded by G. Harry Stein."
   },
   {
-   "i": 1691,
+   "i": 1697,
    "n": "USS Witmere",
    "st": "Active",
    "d": "2262",
@@ -34737,7 +34827,7 @@
    "intro": "The USS Witmere was a Federation starship operated by Starfleet during the 23rd century."
   },
   {
-   "i": 1692,
+   "i": 1698,
    "n": "USS Yamato",
    "r": "BNCC-24383↓, NCC-71807↓",
    "st": "Destroyed",
@@ -34755,7 +34845,7 @@
    "desc": "fiktives Raumschiff"
   },
   {
-   "i": 1693,
+   "i": 1699,
    "n": "USS Yang",
    "r": "NCC-321616",
    "st": "Active",
@@ -34770,7 +34860,7 @@
    "intro": "The USS Yang (NCC-321616) was a Federation starship operated by Starfleet in the 32nd century."
   },
   {
-   "i": 1694,
+   "i": 1700,
    "n": "USS Yorktown",
    "r": "NCC-25345",
    "st": "Active",
@@ -34784,7 +34874,7 @@
    "intro": "The USS Yorktown (NCC-25345) was a 24th century Federation starship operated by Starfleet."
   },
   {
-   "i": 1695,
+   "i": 1701,
    "n": "USS Zantra",
    "r": "NCC-75441",
    "st": "Active",
@@ -34799,7 +34889,7 @@
    "intro": "The USS Zantra (NCC-75441) was a Federation starship that was in service to Starfleet in the early 25th century."
   },
   {
-   "i": 1696,
+   "i": 1702,
    "n": "USS Zhukov",
    "r": "NCC-62136",
    "st": "Active",
@@ -34814,7 +34904,7 @@
    "intro": "The USS Zhukov (NCC-62136) was a 24th century Federation starship operated by Starfleet. It was under the command of Captain ."
   },
   {
-   "i": 1697,
+   "i": 1703,
    "n": "VCF Sh'vhal",
    "st": "Active",
    "d": "2381",
@@ -34827,7 +34917,7 @@
    "intro": "The VCF Sh'vhal was a Vulcan cruiser in service during the late 24th century under the command of Sokel."
   },
   {
-   "i": 1698,
+   "i": 1704,
    "n": "XCV-100",
    "r": "XCV-100",
    "st": "Lost",
@@ -34842,7 +34932,7 @@
    "intro": "XCV-100 was the registry of a ship built on Earth by the United States of America in the aftermath of World War III. It gained a fearsome reputation in space over the next 200 years as a monstrous scavenger ship, variously called Asaasllich, \"Destroyer of Worlds\" or Chach-Ka, \"the Annihilator\", or Astrovore."
   },
   {
-   "i": 1699,
+   "i": 1705,
    "n": "Xarantine outpost",
    "c": -1,
    "f": "none",
@@ -34851,7 +34941,7 @@
    "intro": "The Xarantine outpost was an outpost in space known to have been inhabited or operated by the Xarantine."
   },
   {
-   "i": 1700,
+   "i": 1706,
    "n": "YLT-3069",
    "r": "YLT-3069",
    "st": "Active",
